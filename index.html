@@ -3,10 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pisay/PSHS Demonlist | Semi-official GD website of Pisay!</title>
-<meta name="description" content="Pisay Demonlist Geometry Dash PSHS Demonlist">
+<title>PSHS-MC Demonlist</title>
+<meta name="description" content="Geometry Dash demon rankings for PSHS Main Campus.">
 <link rel="icon" href="./assets/Untitled163_20261030203833.webp" type="image/x-icon">
 <link rel="stylesheet" href="style.css">
+
+<style id="homepage-layout-overhaul">
+/* Homepage-only layout refresh */
+#landingPage{padding-top:clamp(18px,4vw,42px)}
+#landingPage .hero-container{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.8fr);gap:22px;align-items:stretch}
+#landingPage .hero-left{padding:clamp(24px,4vw,46px);border:1px solid rgba(255,255,255,.10);border-radius:24px;background:linear-gradient(145deg,rgba(32,38,55,.94),rgba(15,17,25,.98));box-shadow:0 18px 55px rgba(0,0,0,.22);min-width:0}
+#landingPage .hero-left h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.03;letter-spacing:-.04em;margin:0 0 18px}
+#landingPage .hero-left h1 span{display:block}
+#landingPage .hero-p{font-size:1.05rem;line-height:1.7;max-width:58ch;opacity:.85;margin:0 0 24px}
+#landingPage .hero-buttons{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:30px}
+#landingPage .stat-cards-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 24px}
+#landingPage .stat-card{padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:16px;background:rgba(255,255,255,.035);min-width:0}
+#landingPage .stat-card-num{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:750;letter-spacing:-.03em}
+#landingPage .stat-card-label{font-size:.86rem;opacity:.7;margin-top:5px}
+#landingPage .infra-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#landingPage .infra-card{border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:18px;background:rgba(255,255,255,.025)}
+#landingPage .infra-card h3{font-size:1rem;margin:0 0 8px}
+#landingPage .infra-card p{margin:0;line-height:1.55;opacity:.7;font-size:.9rem}
+#landingPage .news-panel{padding:24px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:rgba(17,20,29,.96);min-width:0;display:flex;flex-direction:column}
+#landingPage .news-panel h2{font-size:1.45rem;margin:0 0 7px}
+#landingPage .news-sub{font-size:.9rem;opacity:.65;margin-bottom:20px}
+#landingPage .changelog-feed{flex:1}
+#landingPage .empty{line-height:1.6}
+@media(max-width:900px){#landingPage .hero-container{grid-template-columns:1fr}#landingPage .news-panel{min-height:280px}}
+@media(max-width:560px){#landingPage .hero-left{padding:22px;border-radius:18px}#landingPage .stat-cards-grid{grid-template-columns:1fr 1fr}#landingPage .stat-card:last-child{grid-column:1/-1}#landingPage .infra-grid{grid-template-columns:1fr}#landingPage .hero-buttons>*{max-width:100%}}
+</style>
+
 </head>
 <body>
 
@@ -22,7 +49,7 @@
 <div id="offlineBanner" class="offline-banner" hidden></div>
 
 <nav class="nav-menu" id="navMenu">
-  <a class="nav-item" href="#landing" onclick="closeNavMenu()">Home Dashboard</a>
+  <a class="nav-item" href="#landing" onclick="closeNavMenu()">Home</a>
   <a class="nav-item" href="#levels" onclick="goToLevelsDashboard(); closeNavMenu();">Lists</a>
   <a class="nav-item" href="#stats" onclick="switchPage('stats'); closeNavMenu();">Stats Viewer</a>
   <div class="nav-dropdown">
@@ -57,16 +84,16 @@
   <div class="app-page active-page" id="landingPage">
     <div class="hero-container">
       <div class="hero-left">
-        <h1>The Best and Only <span>Demonlist of all campuses.</span></h1>
-        <p class="hero-p">Track how your campus improves, compare your ranks in the stats viewer, and don't prioritize this over your grades.</p>
+        <h1>PSHS-MC <span>Demonlist</span></h1>
+        <p class="hero-p">A list of demons beaten by players from PSHS Main Campus. Browse the rankings, check player stats, or submit a record.</p>
         
         <div class="hero-buttons">
     <button class="btn btn-primary" onclick="goToSubmissionBox()">
-        Submit Record
+        Submit a Record
     </button>
 
     <button class="btn btn-outline" onclick="goToLevelsDashboard()">
-        View the List
+        View Lists
     </button>
 
     <!-- DISCORD COMMUNITY BUTTON -->
@@ -92,36 +119,36 @@
         <div class="stat-cards-grid">
           <div class="stat-card">
             <div class="stat-card-num" id="heroCountLevels">--</div>
-            <div class="stat-card-label">Ranked Tiers</div>
+            <div class="stat-card-label">Ranked Levels</div>
           </div>
           <div class="stat-card">
             <div class="stat-card-num" id="heroCountPlayers">--</div>
-            <div class="stat-card-label">Active Players</div>
+            <div class="stat-card-label">Players</div>
           </div>
           <div class="stat-card">
             <div class="stat-card-num" id="heroCountRecords">--</div>
-            <div class="stat-card-label">Verified Records</div>
+            <div class="stat-card-label">Records</div>
           </div>
         </div>
 
         <div class="infra-grid">
           <div class="infra-card">
-            <h3>Full Staff Workflow</h3>
-            <p>Submission queues, verification logs, and audited structural tier placement control.</p>
+            <h3>Staff Panel</h3>
+            <p>Review records, verify completions, and manage the list.</p>
           </div>
           <div class="infra-card">
             <h3>List Management</h3>
-            <p>Strictly calculated parameters covering Main (1-75) and Extended (76-150) tiers safely.</p>
+            <p>View and manage levels on the Main and Extended Lists.</p>
           </div>
         </div>
       </div>
 
       <div class="news-panel">
-        <h2>Latest <span>News Feed</span></h2>
-        <div class="news-sub">Real-time live tier dynamic changes</div>
+        <h2>Recent <span>Changes</span></h2>
+        <div class="news-sub">Recent updates to the list.</div>
         
         <div class="changelog-feed" id="liveChangelogFeed">
-          <div class="empty">Loading recent tracking changes...</div>
+          <div class="empty">Loading recent changes...</div>
         </div>
       </div>
     </div>
@@ -263,7 +290,7 @@
 
       <div class="submission-actions">
         <p class="submission-footnote">Make sure your completion link is accessible to moderators.</p>
-        <button class="btn btn-primary submission-send" id="submitBtn" type="button">Submit Record <span aria-hidden="true">→</span></button>
+        <button class="btn btn-primary submission-send" id="submitBtn" type="button">Submit a Record <span aria-hidden="true">→</span></button>
       </div>
 
       <div class="previous-submissions">
