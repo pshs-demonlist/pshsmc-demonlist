@@ -1714,7 +1714,7 @@
     "img": "https://img.youtube.com/vi/OtThYkW_LGg/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/OtThYkW_LGg",
     "listType": "demon",
-    "rawTier": 18.64,
+    "rawTier": 18.65,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -3097,7 +3097,7 @@
     "img": "https://img.youtube.com/vi/3nxbZAASKUk/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/3nxbZAASKUk",
     "listType": "demon",
-    "rawTier": 10.92,
+    "rawTier": 10.93,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -3626,7 +3626,7 @@
     "img": "https://img.youtube.com/vi/njidj6eyggE/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/njidj6eyggE",
     "listType": "demon",
-    "rawTier": 6.94,
+    "rawTier": 6.93,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -3680,7 +3680,7 @@
     "img": "https://img.youtube.com/vi/nrRFV9jGZdU/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/nrRFV9jGZdU",
     "listType": "demon",
-    "rawTier": 6.88,
+    "rawTier": 6.89,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -3815,7 +3815,7 @@
     "img": "https://img.youtube.com/vi/S2eVhWMC844/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/S2eVhWMC844",
     "listType": "demon",
-    "rawTier": 6.31,
+    "rawTier": 6.3,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -4421,7 +4421,7 @@
     "img": "https://img.youtube.com/vi/Sur8EWTrdRs/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/Sur8EWTrdRs",
     "listType": "demon",
-    "rawTier": 3.19,
+    "rawTier": 3.18,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -5417,42 +5417,8 @@
     ]
   },
   {
-    "id": "122299385",
-    "rank": 163,
-    "name": "GGEZ",
-    "creator": "wetols",
-    "verifier": "dibless",
-    "diff": "Easy Demon",
-    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
-    "img": "https://img.youtube.com/vi/Nz0e-6KbewY/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/Nz0e-6KbewY",
-    "listType": "demon",
-    "rawTier": 1.93,
-    "aredlPlacement": null,
-    "aredlRank": null,
-    "platPosition": null,
-    "date": "2026-06-21T18:36:34.655Z",
-    "campus": "Main Campus",
-    "victorList": [
-      {
-        "name": "dibless",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/Nz0e-6KbewY",
-        "campus": "Main Campus",
-        "date": "2026-06-21T18:36:34.655Z"
-      },
-      {
-        "name": "sSeanyboii",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/xiyERwhBR4M",
-        "campus": "Main Campus",
-        "date": "2026-10-30T14:28:03.184Z"
-      }
-    ]
-  },
-  {
     "id": "143332913",
-    "rank": 164,
+    "rank": 163,
     "name": "Pain Engine",
     "creator": "Wapon77",
     "verifier": "IceRig",
@@ -5481,6 +5447,40 @@
         "video": "https://www.youtube.com/embed/P0VeXsemCmg",
         "campus": "Main Campus",
         "date": "2026-11-06T11:25:34.199Z"
+      }
+    ]
+  },
+  {
+    "id": "122299385",
+    "rank": 164,
+    "name": "GGEZ",
+    "creator": "wetols",
+    "verifier": "dibless",
+    "diff": "Easy Demon",
+    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
+    "img": "https://img.youtube.com/vi/Nz0e-6KbewY/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/Nz0e-6KbewY",
+    "listType": "demon",
+    "rawTier": 1.92,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-06-21T18:36:34.655Z",
+    "campus": "Main Campus",
+    "victorList": [
+      {
+        "name": "dibless",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/Nz0e-6KbewY",
+        "campus": "Main Campus",
+        "date": "2026-06-21T18:36:34.655Z"
+      },
+      {
+        "name": "sSeanyboii",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/xiyERwhBR4M",
+        "campus": "Main Campus",
+        "date": "2026-10-30T14:28:03.184Z"
       }
     ]
   },
