@@ -5826,8 +5826,37 @@
     "ratedPlusLength": null
   },
   {
-    "id": "146589065",
+    "id": "2374518",
     "rank": 164,
+    "name": "Red World",
+    "creator": "saRy & NePtunE",
+    "verifier": "LeadEightyTwo",
+    "diff": "Extreme Demon",
+    "face": "https://gdladder.com/images/demon_logos/extreme_128.webp",
+    "img": "https://img.youtube.com/vi/Ve6DAmxVxVM/mqdefault.jpg",
+    "video": "https://www.youtube.com/embed/Ve6DAmxVxVM",
+    "listType": "demon",
+    "rawTier": 24,
+    "aredlPlacement": 1636,
+    "aredlRank": 1636,
+    "platPosition": null,
+    "date": "2026-12-01T10:08:51.815Z",
+    "campus": "Western Visayas Campus",
+    "victorList": [
+      {
+        "name": "LeadEightyTwo",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/Ve6DAmxVxVM",
+        "campus": "Western Visayas Campus",
+        "date": "2026-12-01T10:08:51.815Z"
+      }
+    ],
+    "ratedPlusTier": 2.79,
+    "ratedPlusLength": null
+  },
+  {
+    "id": "146589065",
+    "rank": 165,
     "name": "Cosmic HIve",
     "creator": "GDSkele",
     "verifier": "ModeraGD",
@@ -5856,7 +5885,7 @@
   },
   {
     "id": "358750",
-    "rank": 165,
+    "rank": 166,
     "name": "Clutterfunk v2",
     "creator": "IIINePtunEIII",
     "verifier": "sSeanyboii",
@@ -5892,7 +5921,7 @@
   },
   {
     "id": "1347537",
-    "rank": 166,
+    "rank": 167,
     "name": "Invisible Clubstep",
     "creator": "J4cKy",
     "verifier": "Akoay",
@@ -5942,7 +5971,7 @@
   },
   {
     "id": "61164979",
-    "rank": 167,
+    "rank": 168,
     "name": "Outside",
     "creator": "cuberry",
     "verifier": "sSeanyboii",
@@ -5971,7 +6000,7 @@
   },
   {
     "id": "86650731",
-    "rank": 168,
+    "rank": 169,
     "name": "Broken Roulette",
     "creator": "NoFlix",
     "verifier": "sSeanyboii",
@@ -6000,7 +6029,7 @@
   },
   {
     "id": "146387767",
-    "rank": 169,
+    "rank": 170,
     "name": "Faerie",
     "creator": "nikver19",
     "verifier": "ModeraGD",
@@ -6036,7 +6065,7 @@
   },
   {
     "id": "112570522",
-    "rank": 170,
+    "rank": 171,
     "name": "Degasi",
     "creator": "Woxius",
     "verifier": "ModeraGD",
@@ -6065,7 +6094,7 @@
   },
   {
     "id": "77132030",
-    "rank": 171,
+    "rank": 172,
     "name": "Ratio Circles",
     "creator": "ch4rlie03",
     "verifier": "sSeanyboii",
@@ -6094,7 +6123,7 @@
   },
   {
     "id": "131475001",
-    "rank": 172,
+    "rank": 173,
     "name": "Hyper Techno",
     "creator": "Bluepper",
     "verifier": "sSeanyboii",
@@ -6130,7 +6159,7 @@
   },
   {
     "id": "139324232",
-    "rank": 173,
+    "rank": 174,
     "name": "mYsTeRy MaNsIoN",
     "creator": "dibless3",
     "verifier": "dibless",
@@ -6173,7 +6202,7 @@
   },
   {
     "id": "5098465",
-    "rank": 174,
+    "rank": 175,
     "name": "Speed of Light",
     "creator": "TheRealSalad",
     "verifier": "sSeanyboii",
@@ -6202,7 +6231,7 @@
   },
   {
     "id": "45622672",
-    "rank": 175,
+    "rank": 176,
     "name": "Depressure",
     "creator": "Serponge",
     "verifier": "aldawg123",
@@ -6231,7 +6260,7 @@
   },
   {
     "id": "80433444",
-    "rank": 176,
+    "rank": 177,
     "name": "Maymory",
     "creator": "ItzKiba",
     "verifier": "sSeanyboii",
@@ -6260,7 +6289,7 @@
   },
   {
     "id": "369294",
-    "rank": 177,
+    "rank": 178,
     "name": "Theory of every v2",
     "creator": "IIINePtunEIII",
     "verifier": "dibless",
@@ -6289,7 +6318,7 @@
   },
   {
     "id": "13037894",
-    "rank": 178,
+    "rank": 179,
     "name": "Infinite Circles",
     "creator": "startor",
     "verifier": "sSeanyboii",
@@ -6318,7 +6347,7 @@
   },
   {
     "id": "143308401",
-    "rank": 179,
+    "rank": 180,
     "name": "entropie",
     "creator": "empsea",
     "verifier": "dibless",
@@ -6354,7 +6383,7 @@
   },
   {
     "id": "143332913",
-    "rank": 180,
+    "rank": 181,
     "name": "Pain Engine",
     "creator": "Wapon77",
     "verifier": "IceRig",
@@ -6390,7 +6419,7 @@
   },
   {
     "id": "122299385",
-    "rank": 181,
+    "rank": 182,
     "name": "GGEZ",
     "creator": "wetols",
     "verifier": "dibless",
@@ -6426,7 +6455,7 @@
   },
   {
     "id": "89886591",
-    "rank": 182,
+    "rank": 183,
     "name": "ISpyWithMyLittleEye",
     "creator": "Voxicat",
     "verifier": "sSeanyboii",
@@ -6483,7 +6512,7 @@
   },
   {
     "id": "3543219",
-    "rank": 183,
+    "rank": 184,
     "name": "Speed Racer",
     "creator": "ZenthicAlpha",
     "verifier": "dibless",
@@ -6540,7 +6569,7 @@
   },
   {
     "id": "186646",
-    "rank": 184,
+    "rank": 185,
     "name": "Crescendo",
     "creator": "MasK463",
     "verifier": "sSeanyboii",
@@ -6569,7 +6598,7 @@
   },
   {
     "id": "393159",
-    "rank": 185,
+    "rank": 186,
     "name": "Impulse",
     "creator": "MrCheeseTigrr",
     "verifier": "Velonity",
@@ -6598,7 +6627,7 @@
   },
   {
     "id": "132698020",
-    "rank": 186,
+    "rank": 187,
     "name": "Square Dash",
     "creator": "SylntNyt",
     "verifier": "sSeanyboii",
@@ -6634,7 +6663,7 @@
   },
   {
     "id": "89269769",
-    "rank": 187,
+    "rank": 188,
     "name": "Robot Upgrade",
     "creator": "BlastiXGD",
     "verifier": "riggonentry",
@@ -6663,7 +6692,7 @@
   },
   {
     "id": "848722",
-    "rank": 188,
+    "rank": 189,
     "name": "Lights And Thunder",
     "creator": "Lyod",
     "verifier": "fortenrique",
@@ -6699,7 +6728,7 @@
   },
   {
     "id": "131426183",
-    "rank": 189,
+    "rank": 190,
     "name": "DJ",
     "creator": "Split72",
     "verifier": "sSeanyboii",
@@ -6742,7 +6771,7 @@
   },
   {
     "id": "149725478",
-    "rank": 190,
+    "rank": 191,
     "name": "AREA 52",
     "creator": "AtharZGD",
     "verifier": "dudsiez404",
@@ -6778,7 +6807,7 @@
   },
   {
     "id": "65765662",
-    "rank": 191,
+    "rank": 192,
     "name": "iS",
     "creator": "Grenate",
     "verifier": "dibless",
@@ -6814,7 +6843,7 @@
   },
   {
     "id": "56587109",
-    "rank": 192,
+    "rank": 193,
     "name": "phjork",
     "creator": "cerufiffy",
     "verifier": "sSeanyboii",
@@ -6850,7 +6879,7 @@
   },
   {
     "id": "128665322",
-    "rank": 193,
+    "rank": 194,
     "name": "red alert",
     "creator": "ratliffigd",
     "verifier": "dibless",
@@ -6886,7 +6915,7 @@
   },
   {
     "id": "93530247",
-    "rank": 194,
+    "rank": 195,
     "name": "Weird world",
     "creator": "Tinraz",
     "verifier": "sSeanyboii",
@@ -6915,7 +6944,7 @@
   },
   {
     "id": "56302791",
-    "rank": 195,
+    "rank": 196,
     "name": "Rise",
     "creator": "Wintter",
     "verifier": "sSeanyboii",
@@ -6944,7 +6973,7 @@
   },
   {
     "id": "56210242",
-    "rank": 196,
+    "rank": 197,
     "name": "Shiver",
     "creator": "SpKale",
     "verifier": "eelektrance",
@@ -7001,7 +7030,7 @@
   },
   {
     "id": "87257787",
-    "rank": 197,
+    "rank": 198,
     "name": "V01D",
     "creator": "MinAY",
     "verifier": "sSeanyboii",
@@ -7030,7 +7059,7 @@
   },
   {
     "id": "142685157",
-    "rank": 198,
+    "rank": 199,
     "name": "GTA Z",
     "creator": "EVILF",
     "verifier": "dibless",
@@ -7066,7 +7095,7 @@
   },
   {
     "id": "5904109",
-    "rank": 199,
+    "rank": 200,
     "name": "Platinum Adventure",
     "creator": "Jerry4",
     "verifier": "sSeanyboii",
@@ -7137,7 +7166,7 @@
   },
   {
     "id": "119124920",
-    "rank": 200,
+    "rank": 201,
     "name": "UNSORTED M I X",
     "creator": "xvia",
     "verifier": "sSeanyboii",
@@ -7166,7 +7195,7 @@
   },
   {
     "id": "126502545",
-    "rank": 201,
+    "rank": 202,
     "name": "MachinA DeluXXe",
     "creator": "sink",
     "verifier": "sSeanyboii",
@@ -7195,7 +7224,7 @@
   },
   {
     "id": "55520",
-    "rank": 202,
+    "rank": 203,
     "name": "THE LIGHTNING ROAD",
     "creator": "Timeless Real",
     "verifier": "Akoay",
@@ -7266,7 +7295,7 @@
   },
   {
     "id": "13519",
-    "rank": 203,
+    "rank": 204,
     "name": "The Nightmare",
     "creator": "Jax",
     "verifier": "sSeanyboii",
@@ -7344,7 +7373,7 @@
   },
   {
     "id": "150019807",
-    "rank": 204,
+    "rank": 205,
     "name": "Potato cooker",
     "creator": "MagnusHMgd",
     "verifier": "LightBlu",
