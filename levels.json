@@ -16,6 +16,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "56",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -24,8 +25,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "56"
+    ]
   },
   {
     "id": "88203501",
@@ -44,6 +44,7 @@
     "platPosition": null,
     "date": "2026-07-04T12:37:38.666Z",
     "campus": "Zamboanga Peninsula Region Campus",
+    "listpercent": "80",
     "victorList": [
       {
         "name": "Fortnitekid420",
@@ -52,8 +53,7 @@
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-07-04T12:37:38.666Z"
       }
-    ],
-    "listpercent": "80"
+    ]
   },
   {
     "id": "52374843",
@@ -72,6 +72,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "68",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -80,8 +81,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "68"
+    ]
   },
   {
     "id": "71912451",
@@ -100,6 +100,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "66",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -108,8 +109,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "66"
+    ]
   },
   {
     "id": "82172844",
@@ -128,6 +128,7 @@
     "platPosition": null,
     "date": "2026-07-04T12:38:35.050Z",
     "campus": "Zamboanga Peninsula Region Campus",
+    "listpercent": "75",
     "victorList": [
       {
         "name": "Fortnitekid420",
@@ -136,8 +137,7 @@
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-07-04T12:38:35.050Z"
       }
-    ],
-    "listpercent": "75"
+    ]
   },
   {
     "id": "112351854",
@@ -156,6 +156,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "77",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -164,8 +165,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "77"
+    ]
   },
   {
     "id": "79997992",
@@ -184,6 +184,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "60",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -192,8 +193,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "60"
+    ]
   },
   {
     "id": "46763581",
@@ -212,6 +212,7 @@
     "platPosition": null,
     "date": "2026-06-27T22:25:55.036Z",
     "campus": "Main Campus",
+    "listpercent": "75",
     "victorList": [
       {
         "name": "wkwo1",
@@ -220,8 +221,7 @@
         "campus": "Main Campus",
         "date": "2026-06-27T22:25:55.036Z"
       }
-    ],
-    "listpercent": "75"
+    ]
   },
   {
     "id": "26681070",
@@ -240,6 +240,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "65",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -255,8 +256,7 @@
         "campus": "Main Campus",
         "date": "2026-08-22T02:12:42.249Z"
       }
-    ],
-    "listpercent": "65"
+    ]
   },
   {
     "id": "51584312",
@@ -275,6 +275,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "80",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -283,8 +284,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "80"
+    ]
   },
   {
     "id": "111797205",
@@ -303,6 +303,7 @@
     "platPosition": null,
     "date": "2026-07-03T00:00:01.000Z",
     "campus": "Davao Region Campus",
+    "listpercent": "82",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -311,8 +312,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-03T00:00:01.000Z"
       }
-    ],
-    "listpercent": "82"
+    ]
   },
   {
     "id": "60603962",
@@ -331,6 +331,7 @@
     "platPosition": null,
     "date": "2026-07-04T12:02:43.088Z",
     "campus": "Davao Region Campus",
+    "listpercent": "70",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -339,8 +340,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-04T12:02:43.088Z"
       }
-    ],
-    "listpercent": "70"
+    ]
   },
   {
     "id": "38235367",
@@ -359,6 +359,7 @@
     "platPosition": null,
     "date": "2026-07-04T11:56:21.031Z",
     "campus": "Davao Region Campus",
+    "listpercent": "68",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -367,8 +368,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-04T11:56:21.031Z"
       }
-    ],
-    "listpercent": "68"
+    ]
   },
   {
     "id": "34057654",
@@ -387,6 +387,7 @@
     "platPosition": null,
     "date": "2026-08-05T19:24:38.000Z",
     "campus": "Davao Region Campus",
+    "listpercent": "66",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -395,8 +396,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-08-05T19:24:38.000Z"
       }
-    ],
-    "listpercent": "66"
+    ]
   },
   {
     "id": "57430694",
@@ -442,6 +442,7 @@
     "platPosition": null,
     "date": "2026-08-20T18:47:18.038Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "78",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -457,8 +458,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-08-21T22:10:24.920Z"
       }
-    ],
-    "listpercent": "78"
+    ]
   },
   {
     "id": "35448603",
@@ -477,6 +477,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "66",
     "victorList": [
       {
         "name": "voxigmd",
@@ -492,8 +493,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-03T00:00:01.000Z"
       }
-    ],
-    "listpercent": "66"
+    ]
   },
   {
     "id": "23262780",
@@ -512,6 +512,7 @@
     "platPosition": null,
     "date": "2026-09-29T23:20:15.779Z",
     "campus": "Main Campus",
+    "listpercent": "63",
     "victorList": [
       {
         "name": "LightBlu",
@@ -520,8 +521,7 @@
         "campus": "Main Campus",
         "date": "2026-09-29T23:20:15.779Z"
       }
-    ],
-    "listpercent": "63"
+    ]
   },
   {
     "id": "129561693",
@@ -540,6 +540,7 @@
     "platPosition": null,
     "date": "2026-07-07T10:51:01.654Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "61",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -548,8 +549,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-07-07T10:51:01.654Z"
       }
-    ],
-    "listpercent": "61"
+    ]
   },
   {
     "id": "68848817",
@@ -568,6 +568,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "70",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -583,8 +584,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-07-30T19:39:18.565Z"
       }
-    ],
-    "listpercent": "70"
+    ]
   },
   {
     "id": "77008332",
@@ -630,6 +630,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "72",
     "victorList": [
       {
         "name": "sadboi202",
@@ -694,8 +695,7 @@
         "campus": "Main Campus",
         "date": "2026-10-17T20:51:42.969Z"
       }
-    ],
-    "listpercent": "72"
+    ]
   },
   {
     "id": "57595201",
@@ -714,6 +714,7 @@
     "platPosition": null,
     "date": "2026-10-03T22:50:54.853Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -722,8 +723,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-10-03T22:50:54.853Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "25610878",
@@ -742,6 +742,7 @@
     "platPosition": null,
     "date": "2026-11-06T14:40:20.088Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "Lobster999",
@@ -750,8 +751,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-11-06T14:40:20.088Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "20159880",
@@ -770,6 +770,7 @@
     "platPosition": null,
     "date": "2026-07-06T21:03:34.840Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -778,8 +779,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-06T21:03:34.840Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "63377357",
@@ -798,6 +798,7 @@
     "platPosition": null,
     "date": "2026-07-04T11:58:00.997Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -806,8 +807,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-04T11:58:00.997Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "55184818",
@@ -826,6 +826,7 @@
     "platPosition": null,
     "date": "2026-11-09T13:40:47.788Z",
     "campus": "Davao Region Campus",
+    "listpercent": "70",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -834,8 +835,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-11-09T13:40:47.788Z"
       }
-    ],
-    "listpercent": "70"
+    ]
   },
   {
     "id": "95757926",
@@ -854,6 +854,7 @@
     "platPosition": null,
     "date": "2026-07-07T01:42:56.723Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -862,8 +863,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-07-07T01:42:56.723Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "93916671",
@@ -882,6 +882,7 @@
     "platPosition": null,
     "date": "2026-07-05T13:43:14.026Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sskazeye",
@@ -897,8 +898,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-08-19T15:30:33.000Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "18697406",
@@ -917,6 +917,7 @@
     "platPosition": null,
     "date": "2026-11-24T13:23:58.388Z",
     "campus": "Davao Region Campus",
+    "listpercent": "72",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -925,8 +926,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-11-24T13:23:58.388Z"
       }
-    ],
-    "listpercent": "72"
+    ]
   },
   {
     "id": "20077821",
@@ -945,6 +945,7 @@
     "platPosition": null,
     "date": "2026-07-06T21:02:03.582Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -953,8 +954,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-06T21:02:03.582Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "56089612",
@@ -973,6 +973,7 @@
     "platPosition": null,
     "date": "2026-07-03T00:00:01.000Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -988,8 +989,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-11-12T12:23:47.712Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "69491632",
@@ -1008,6 +1008,7 @@
     "platPosition": null,
     "date": "2026-07-05T13:30:14.136Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "cosmopopz",
@@ -1023,8 +1024,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-11-16T05:22:35.534Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "54917442",
@@ -1043,6 +1043,7 @@
     "platPosition": null,
     "date": "2026-07-05T13:29:24.460Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "cosmopopz",
@@ -1051,8 +1052,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-05T13:29:24.460Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "20761188",
@@ -1071,6 +1071,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Central Luzon Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "cosmopopz",
@@ -1093,8 +1094,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-10-30T23:04:31.544Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "30219145",
@@ -1113,6 +1113,7 @@
     "platPosition": null,
     "date": "2026-07-05T13:27:17.355Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "cosmopopz",
@@ -1121,8 +1122,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-05T13:27:17.355Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "110980754",
@@ -1141,6 +1141,7 @@
     "platPosition": null,
     "date": "2026-10-13T22:06:49.919Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -1156,8 +1157,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-11-16T04:54:41.128Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "112412828",
@@ -1176,6 +1176,7 @@
     "platPosition": null,
     "date": "2026-09-05T18:47:08.784Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -1184,8 +1185,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-09-05T18:47:08.784Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "79807331",
@@ -1204,6 +1204,7 @@
     "platPosition": null,
     "date": "2026-11-24T13:24:59.444Z",
     "campus": "Davao Region Campus",
+    "listpercent": "74",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -1212,8 +1213,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-11-24T13:24:59.444Z"
       }
-    ],
-    "listpercent": "74"
+    ]
   },
   {
     "id": "3979721",
@@ -1232,6 +1232,7 @@
     "platPosition": null,
     "date": "2026-06-23T20:14:22.845Z",
     "campus": "",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sadboi202",
@@ -1282,8 +1283,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-10-30T22:17:19.612Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "125881154",
@@ -1302,6 +1302,7 @@
     "platPosition": null,
     "date": "2026-11-05T10:20:58.378Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "fortenrique",
@@ -1310,8 +1311,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-05T10:20:58.378Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "119732476",
@@ -1330,6 +1330,7 @@
     "platPosition": null,
     "date": "2026-11-16T04:56:37.479Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "65",
     "victorList": [
       {
         "name": "sskazeye",
@@ -1338,8 +1339,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-11-16T04:56:37.479Z"
       }
-    ],
-    "listpercent": "65"
+    ]
   },
   {
     "id": "85972099",
@@ -1358,6 +1358,7 @@
     "platPosition": null,
     "date": "2026-10-11T20:09:04.106Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -1366,8 +1367,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-10-11T20:09:04.106Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "61910810",
@@ -1386,6 +1386,7 @@
     "platPosition": null,
     "date": "2026-09-14T09:42:20.737Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "cosmopopz",
@@ -1394,8 +1395,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-09-14T09:42:20.737Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "127135884",
@@ -1414,6 +1414,7 @@
     "platPosition": null,
     "date": "2026-10-10T22:24:53.513Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "Lobster999",
@@ -1422,8 +1423,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-10-10T22:24:53.513Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "119259720",
@@ -1442,6 +1442,7 @@
     "platPosition": null,
     "date": "2026-10-15T19:07:37.806Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "cosmopopz",
@@ -1450,8 +1451,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-10-15T19:07:37.806Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "56916170",
@@ -1470,6 +1470,7 @@
     "platPosition": null,
     "date": "2026-11-20T13:17:01.050Z",
     "campus": "Davao Region Campus",
+    "listpercent": "80",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -1478,8 +1479,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-11-20T13:17:01.050Z"
       }
-    ],
-    "listpercent": "80"
+    ]
   },
   {
     "id": "138356396",
@@ -1498,6 +1498,7 @@
     "platPosition": null,
     "date": "2026-08-09T12:41:47.481Z",
     "campus": "Zamboanga Peninsula Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "Fortnitekid420",
@@ -1520,8 +1521,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-10-10T15:52:48.397Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "76196489",
@@ -1540,6 +1540,7 @@
     "platPosition": null,
     "date": "2026-11-01T21:33:32.181Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -1548,8 +1549,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-11-01T21:33:32.181Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "81148582",
@@ -1568,6 +1568,7 @@
     "platPosition": null,
     "date": "2026-07-04T12:50:47.207Z",
     "campus": "Zamboanga Peninsula Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "Fortnitekid420",
@@ -1590,8 +1591,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-08-29T15:21:58.199Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "61079355",
@@ -1610,6 +1610,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "voxigmd",
@@ -1695,8 +1696,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-20T12:55:27.382Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "114933189",
@@ -1715,6 +1715,7 @@
     "platPosition": null,
     "date": "2026-08-29T15:20:54.485Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "IceRig",
@@ -1723,8 +1724,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-08-29T15:20:54.485Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "2374518",
@@ -1770,6 +1770,7 @@
     "platPosition": null,
     "date": "2026-07-03T00:00:01.000Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -1778,8 +1779,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-03T00:00:01.000Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "23298409",
@@ -1798,6 +1798,7 @@
     "platPosition": null,
     "date": "2026-07-06T21:00:28.055Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -1806,8 +1807,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-06T21:00:28.055Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "14145098",
@@ -1826,6 +1826,7 @@
     "platPosition": null,
     "date": "2026-06-10T17:49:08.548Z",
     "campus": "Main Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -1848,8 +1849,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-02T15:34:07.991Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "61137742",
@@ -1868,6 +1868,7 @@
     "platPosition": null,
     "date": "2026-07-06T20:58:09.808Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sskazeye",
@@ -1883,8 +1884,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-06T20:59:02.852Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "102265892",
@@ -1903,6 +1903,7 @@
     "platPosition": null,
     "date": "2026-06-23T19:25:27.519Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "IceRig",
@@ -1911,8 +1912,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-06-23T19:25:27.519Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "59626284",
@@ -1931,6 +1931,7 @@
     "platPosition": null,
     "date": "2026-11-18T08:11:59.692Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "60",
     "victorList": [
       {
         "name": "Lobster999",
@@ -1939,8 +1940,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-11-18T08:11:59.692Z"
       }
-    ],
-    "listpercent": "60"
+    ]
   },
   {
     "id": "5155022",
@@ -1959,6 +1959,7 @@
     "platPosition": null,
     "date": "2026-06-21T12:10:30.924Z",
     "campus": "Main Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "dibless",
@@ -2009,8 +2010,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-02T15:35:10.793Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "82824219",
@@ -2029,6 +2029,7 @@
     "platPosition": null,
     "date": "2026-07-06T20:59:48.156Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sskazeye",
@@ -2044,8 +2045,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-09-16T16:39:00.608Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "15395840",
@@ -2064,6 +2064,7 @@
     "platPosition": null,
     "date": "2026-11-18T10:39:32.552Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "78",
     "victorList": [
       {
         "name": "Lobster999",
@@ -2072,8 +2073,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-11-18T10:39:32.552Z"
       }
-    ],
-    "listpercent": "78"
+    ]
   },
   {
     "id": "13437081",
@@ -2092,6 +2092,7 @@
     "platPosition": null,
     "date": "2026-07-06T20:57:09.762Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -2100,8 +2101,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-06T20:57:09.762Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "9145341",
@@ -2120,6 +2120,7 @@
     "platPosition": null,
     "date": "2026-11-05T14:03:11.249Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -2128,8 +2129,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-11-05T14:03:11.249Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "4706930",
@@ -2148,6 +2148,7 @@
     "platPosition": null,
     "date": "2026-06-23T20:16:29.873Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "voxigmd",
@@ -2163,8 +2164,7 @@
         "campus": "Main Campus",
         "date": "2026-07-07T12:45:21.187Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "27655282",
@@ -2183,6 +2183,7 @@
     "platPosition": null,
     "date": "2026-06-27T14:50:58.031Z",
     "campus": "Main Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "LightBlu",
@@ -2198,8 +2199,7 @@
         "campus": "Main Campus",
         "date": "2026-07-06T19:47:54.372Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "60619762",
@@ -2218,6 +2218,7 @@
     "platPosition": null,
     "date": "2026-06-22T23:54:32.516Z",
     "campus": "",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "aldawg123",
@@ -2268,8 +2269,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-09-04T12:37:02.084Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "72240540",
@@ -2288,6 +2288,7 @@
     "platPosition": null,
     "date": "2026-11-19T12:49:17.549Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "65",
     "victorList": [
       {
         "name": "Lobster999",
@@ -2296,8 +2297,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-11-19T12:49:17.549Z"
       }
-    ],
-    "listpercent": "65"
+    ]
   },
   {
     "id": "7054561",
@@ -2316,6 +2316,7 @@
     "platPosition": null,
     "date": "2026-06-23T14:05:39.167Z",
     "campus": "",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sadboi202",
@@ -2352,8 +2353,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-01T14:42:07.976Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "5232805",
@@ -2372,6 +2372,7 @@
     "platPosition": null,
     "date": "2026-11-19T12:51:09.205Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "68",
     "victorList": [
       {
         "name": "Lobster999",
@@ -2380,8 +2381,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-11-19T12:51:09.205Z"
       }
-    ],
-    "listpercent": "68"
+    ]
   },
   {
     "id": "56568010",
@@ -2400,6 +2400,7 @@
     "platPosition": null,
     "date": "2026-06-22T11:56:40.908Z",
     "campus": "Main Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "dibless",
@@ -2415,8 +2416,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-08-29T22:42:19.340Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "4957691",
@@ -2435,6 +2435,7 @@
     "platPosition": null,
     "date": "2026-06-29T20:24:42.366Z",
     "campus": "Main Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -2464,8 +2465,7 @@
         "campus": "Main Campus",
         "date": "2026-09-13T19:11:41.818Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "47620786",
@@ -2484,6 +2484,7 @@
     "platPosition": null,
     "date": "2026-06-26T21:50:43.952Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "IceRig",
@@ -2513,8 +2514,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-27T20:58:19.745Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "58570720",
@@ -2533,6 +2533,7 @@
     "platPosition": null,
     "date": "2026-07-05T13:32:53.897Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "cosmopopz",
@@ -2541,8 +2542,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-05T13:32:53.897Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "4545425",
@@ -2561,6 +2561,7 @@
     "platPosition": null,
     "date": "2026-06-28T18:02:58.442Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "IceRig",
@@ -2576,8 +2577,7 @@
         "campus": "Main Campus",
         "date": "2026-11-18T09:10:45.506Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "89749730",
@@ -2596,6 +2596,7 @@
     "platPosition": null,
     "date": "2026-09-24T21:09:59.572Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "Lobster999",
@@ -2604,8 +2605,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-09-24T21:09:59.572Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "10312917",
@@ -2624,6 +2624,7 @@
     "platPosition": null,
     "date": "2026-07-04T12:20:04.599Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -2639,8 +2640,7 @@
         "campus": "Main Campus",
         "date": "2026-11-16T07:57:56.053Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "43945511",
@@ -2659,6 +2659,7 @@
     "platPosition": null,
     "date": "2026-10-24T19:40:22.255Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "LeadEightyTwo",
@@ -2667,8 +2668,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-24T19:40:22.255Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "38005686",
@@ -2687,6 +2687,7 @@
     "platPosition": null,
     "date": "2026-11-05T14:32:18.877Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -2695,8 +2696,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-11-05T14:32:18.877Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "19564763",
@@ -2715,6 +2715,7 @@
     "platPosition": null,
     "date": "2026-07-04T12:06:26.171Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -2723,8 +2724,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-04T12:06:26.171Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "11402965",
@@ -2743,6 +2743,7 @@
     "platPosition": null,
     "date": "2026-06-23T14:05:59.429Z",
     "campus": "",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "aldawg123",
@@ -2779,8 +2780,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-02T11:54:51.417Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "5310094",
@@ -2799,6 +2799,7 @@
     "platPosition": null,
     "date": "2026-07-14T21:57:42.498Z",
     "campus": "Main Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -2814,8 +2815,7 @@
         "campus": "Main Campus",
         "date": "2026-11-15T16:17:52.055Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "6988264",
@@ -2834,6 +2834,7 @@
     "platPosition": null,
     "date": "2026-08-28T21:30:09.157Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -2842,8 +2843,7 @@
         "campus": "Main Campus",
         "date": "2026-08-28T21:30:09.157Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "44062068",
@@ -2862,6 +2862,7 @@
     "platPosition": null,
     "date": "2026-06-24T22:01:26.859Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -2891,8 +2892,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-08-23T14:44:21.141Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "40945673",
@@ -2911,6 +2911,7 @@
     "platPosition": null,
     "date": "2026-08-10T13:09:17.670Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -2926,8 +2927,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-24T20:30:26.685Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "10162215",
@@ -2946,6 +2946,7 @@
     "platPosition": null,
     "date": "2026-10-20T12:56:29.869Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -2954,8 +2955,7 @@
         "campus": "Main Campus",
         "date": "2026-10-20T12:56:29.869Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "113554991",
@@ -2974,6 +2974,7 @@
     "platPosition": null,
     "date": "2026-07-07T11:34:14.773Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -2982,8 +2983,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-07-07T11:34:14.773Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "3013070",
@@ -3002,6 +3002,7 @@
     "platPosition": null,
     "date": "2026-11-17T13:39:08.547Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "Lobster999",
@@ -3010,8 +3011,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-11-17T13:39:08.547Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "67300705",
@@ -3030,6 +3030,7 @@
     "platPosition": null,
     "date": "2026-06-24T18:35:15.059Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -3045,8 +3046,7 @@
         "campus": "Northern Mindanao Campus",
         "date": "2026-06-24T18:35:15.059Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "4192768",
@@ -3065,6 +3065,7 @@
     "platPosition": null,
     "date": "2026-06-27T17:18:46.313Z",
     "campus": "Northern Mindanao Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "saulgoodman4",
@@ -3073,8 +3074,7 @@
         "campus": "Northern Mindanao Campus",
         "date": "2026-06-27T17:18:46.313Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "4284013",
@@ -3093,6 +3093,7 @@
     "platPosition": null,
     "date": "2026-06-23T14:06:11.955Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sadboi202",
@@ -3136,8 +3137,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-07-06T21:00:31.185Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "6939821",
@@ -3156,6 +3156,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -3199,8 +3200,7 @@
         "campus": "Main Campus",
         "date": "2026-11-02T21:14:32.845Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "129645867",
@@ -3219,6 +3219,7 @@
     "platPosition": null,
     "date": "2026-08-29T22:20:29.464Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -3227,8 +3228,7 @@
         "campus": "Main Campus",
         "date": "2026-08-29T22:20:29.464Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "76159556",
@@ -3247,6 +3247,7 @@
     "platPosition": null,
     "date": "2026-10-17T18:48:32.354Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "zenorezi",
@@ -3255,8 +3256,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-17T18:48:32.354Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "63075323",
@@ -3275,6 +3275,7 @@
     "platPosition": null,
     "date": "2026-06-19T22:03:31.051Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -3283,8 +3284,7 @@
         "campus": "Main Campus",
         "date": "2026-06-19T22:03:31.051Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "38398923",
@@ -3303,6 +3303,7 @@
     "platPosition": null,
     "date": "2026-07-07T15:00:51.702Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -3311,8 +3312,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-07-07T15:00:51.702Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "92742742",
@@ -3331,6 +3331,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -3339,8 +3340,7 @@
         "campus": "",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "2842129",
@@ -3359,6 +3359,7 @@
     "platPosition": null,
     "date": "2026-11-02T12:34:36.310Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "LeadEightyTwo",
@@ -3367,8 +3368,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-02T12:34:36.310Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "21761387",
@@ -3387,6 +3387,7 @@
     "platPosition": null,
     "date": "2026-07-05T21:23:17.000Z",
     "campus": "Zamboanga Peninsula Region Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "Fortnitekid420",
@@ -3402,8 +3403,7 @@
         "campus": "Main Campus",
         "date": "2026-10-30T14:28:26.752Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "109679428",
@@ -3422,6 +3422,7 @@
     "platPosition": null,
     "date": "2026-09-10T15:00:40.649Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dudsiez404",
@@ -3437,8 +3438,7 @@
         "campus": "Main Campus",
         "date": "2026-09-12T15:04:13.939Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "114532158",
@@ -3457,6 +3457,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -3472,8 +3473,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-07-04T11:54:31.241Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "111205474",
@@ -3492,6 +3492,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -3500,8 +3501,7 @@
         "campus": "",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "25706351",
@@ -3520,6 +3520,7 @@
     "platPosition": null,
     "date": "2026-06-22T21:08:35.635Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -3535,8 +3536,7 @@
         "campus": "Main Campus",
         "date": "2026-12-03T15:07:14.803Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "60887211",
@@ -3555,6 +3555,7 @@
     "platPosition": null,
     "date": "2026-10-05T20:15:12.655Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "zenorezi",
@@ -3563,8 +3564,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-05T20:15:12.655Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "3264805",
@@ -3583,6 +3583,7 @@
     "platPosition": null,
     "date": "2026-06-22T20:38:32.666Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -3591,8 +3592,7 @@
         "campus": "Main Campus",
         "date": "2026-06-22T20:38:32.666Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "78079575",
@@ -3611,6 +3611,7 @@
     "platPosition": null,
     "date": "2026-09-24T20:40:09.427Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -3626,8 +3627,7 @@
         "campus": "Main Campus",
         "date": "2026-09-25T13:55:41.526Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "16667379",
@@ -3646,6 +3646,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "LightBlu",
@@ -3661,8 +3662,7 @@
         "campus": "",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "58002670",
@@ -3681,6 +3681,7 @@
     "platPosition": null,
     "date": "2026-06-25T14:31:09.693Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -3710,8 +3711,7 @@
         "campus": "Main Campus",
         "date": "2026-07-10T10:15:15.281Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "18834999",
@@ -3730,6 +3730,7 @@
     "platPosition": null,
     "date": "2026-10-11T23:41:05.463Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -3738,8 +3739,7 @@
         "campus": "Main Campus",
         "date": "2026-10-11T23:41:05.463Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "134645078",
@@ -3758,6 +3758,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -3780,8 +3781,7 @@
         "campus": "Main Campus",
         "date": "2026-10-30T14:28:18.166Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "7705437",
@@ -3800,6 +3800,7 @@
     "platPosition": null,
     "date": "2026-10-31T12:52:32.690Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -3815,8 +3816,7 @@
         "campus": "Main Campus",
         "date": "2026-12-03T16:03:24.274Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "102824396",
@@ -3835,6 +3835,7 @@
     "platPosition": null,
     "date": "2026-07-11T14:30:27.012Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "MatMat0",
@@ -3843,8 +3844,7 @@
         "campus": "Main Campus",
         "date": "2026-07-11T14:30:27.012Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "21337579",
@@ -3863,6 +3863,7 @@
     "platPosition": null,
     "date": "2026-06-22T16:17:17.312Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -3871,8 +3872,7 @@
         "campus": "Main Campus",
         "date": "2026-06-22T16:17:17.312Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "94716697",
@@ -3891,6 +3891,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -3899,8 +3900,7 @@
         "campus": "Main Campus",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "91402",
@@ -3919,6 +3919,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "eelektrance",
@@ -3927,8 +3928,7 @@
         "campus": "",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "100417573",
@@ -3947,6 +3947,7 @@
     "platPosition": null,
     "date": "2026-07-14T16:30:20.767Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "MatMat0",
@@ -3955,8 +3956,7 @@
         "campus": "Main Campus",
         "date": "2026-07-14T16:30:20.767Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "118509879",
@@ -3975,6 +3975,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -3983,8 +3984,7 @@
         "campus": "",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "139794141",
@@ -4003,6 +4003,7 @@
     "platPosition": null,
     "date": "2026-11-05T16:35:09.586Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "tacoballGMD",
@@ -4011,8 +4012,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-05T16:35:09.586Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "61417747",
@@ -4031,6 +4031,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4053,8 +4054,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-29T22:35:18.483Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "78724250",
@@ -4073,6 +4073,7 @@
     "platPosition": null,
     "date": "2026-10-29T20:59:51.622Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -4088,8 +4089,7 @@
         "campus": "Main Campus",
         "date": "2026-11-07T13:04:58.739Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "7016598",
@@ -4108,6 +4108,7 @@
     "platPosition": null,
     "date": "2026-06-22T09:27:39.730Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4116,8 +4117,7 @@
         "campus": "Main Campus",
         "date": "2026-06-22T09:27:39.730Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "10972106",
@@ -4136,6 +4136,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -4158,8 +4159,7 @@
         "campus": "Main Campus",
         "date": "2026-09-06T13:14:27.223Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "34085027",
@@ -4178,6 +4178,7 @@
     "platPosition": null,
     "date": "2026-06-22T20:41:45.942Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4235,8 +4236,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-04T09:53:53.286Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "96716452",
@@ -4255,6 +4255,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4277,8 +4278,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-02T16:18:26.153Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "125574247",
@@ -4297,6 +4297,7 @@
     "platPosition": null,
     "date": "2026-08-23T15:52:59.511Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dudsiez404",
@@ -4305,8 +4306,7 @@
         "campus": "Main Campus",
         "date": "2026-08-23T15:52:59.511Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "78964835",
@@ -4325,6 +4325,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4333,8 +4334,7 @@
         "campus": "Main Campus",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "72810041",
@@ -4353,6 +4353,7 @@
     "platPosition": null,
     "date": "2026-07-13T17:02:43.798Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4361,8 +4362,7 @@
         "campus": "Main Campus",
         "date": "2026-07-13T17:02:43.798Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "85695827",
@@ -4381,6 +4381,7 @@
     "platPosition": null,
     "date": "2026-07-06T20:56:46.525Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sskazeye",
@@ -4389,8 +4390,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-07-06T20:56:46.525Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "20",
@@ -4409,6 +4409,7 @@
     "platPosition": null,
     "date": "2026-06-21T20:26:59.582Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4445,8 +4446,7 @@
         "campus": "Main Campus",
         "date": "2026-11-03T14:48:46.267Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "92270379",
@@ -4465,6 +4465,7 @@
     "platPosition": null,
     "date": "2026-10-31T14:22:31.187Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "Riggonentry",
@@ -4473,8 +4474,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-31T14:22:31.187Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "99246761",
@@ -4493,6 +4493,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:12.000Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4501,8 +4502,7 @@
         "campus": "Main Campus",
         "date": "2026-06-17T01:42:12.000Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "147089901",
@@ -4521,6 +4521,7 @@
     "platPosition": null,
     "date": "2026-09-10T22:34:36.087Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -4529,8 +4530,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-09-10T22:34:36.087Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "26245696",
@@ -4549,6 +4549,7 @@
     "platPosition": null,
     "date": "2026-07-14T21:58:29.616Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4557,8 +4558,7 @@
         "campus": "Main Campus",
         "date": "2026-07-14T21:58:29.616Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "11588490",
@@ -4577,6 +4577,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sadboi202",
@@ -4606,8 +4607,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-04T09:37:08.931Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "75603568",
@@ -4626,6 +4626,7 @@
     "platPosition": null,
     "date": "2026-11-05T18:22:42.749Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "fortenrique",
@@ -4634,8 +4635,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-05T18:22:42.749Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "18735780",
@@ -4654,6 +4654,7 @@
     "platPosition": null,
     "date": "2026-06-21T08:03:33.090Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -4676,8 +4677,7 @@
         "campus": "Main Campus",
         "date": "2026-11-12T07:40:47.267Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "7116121",
@@ -4696,6 +4696,7 @@
     "platPosition": null,
     "date": "2026-07-10T20:45:48.750Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4711,8 +4712,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-01T14:31:45.680Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "17235008",
@@ -4731,6 +4731,7 @@
     "platPosition": null,
     "date": "2026-08-23T15:56:11.546Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dudsiez404",
@@ -4753,8 +4754,7 @@
         "campus": "Main Campus",
         "date": "2026-11-29T13:05:59.163Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "112204024",
@@ -4773,6 +4773,7 @@
     "platPosition": null,
     "date": "2026-11-02T16:22:56.582Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "LeadEightyTwo",
@@ -4781,8 +4782,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-02T16:22:56.582Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "2997354",
@@ -4801,6 +4801,7 @@
     "platPosition": null,
     "date": "2026-06-29T21:24:10.640Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -4830,8 +4831,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-29T22:46:20.703Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "138060545",
@@ -4850,6 +4850,7 @@
     "platPosition": null,
     "date": "2026-06-21T18:35:22.896Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -4865,8 +4866,7 @@
         "campus": "Main Campus",
         "date": "2026-10-30T14:27:43.834Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "19",
@@ -4885,6 +4885,7 @@
     "platPosition": null,
     "date": "2026-06-21T20:21:50.748Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4928,8 +4929,7 @@
         "campus": "Main Campus",
         "date": "2026-11-05T12:03:29.737Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "94088072",
@@ -4948,6 +4948,7 @@
     "platPosition": null,
     "date": "2026-07-08T14:32:21.855Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4956,8 +4957,7 @@
         "campus": "Main Campus",
         "date": "2026-07-08T14:32:21.855Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "14000484",
@@ -4976,6 +4976,7 @@
     "platPosition": null,
     "date": "2026-06-21T16:07:54.353Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -4991,8 +4992,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-20T16:05:37.597Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "9864147",
@@ -5011,6 +5011,7 @@
     "platPosition": null,
     "date": "2026-11-23T09:18:09.766Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "LightBlu",
@@ -5019,8 +5020,7 @@
         "campus": "Main Campus",
         "date": "2026-11-23T09:18:09.766Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "72496590",
@@ -5039,6 +5039,7 @@
     "platPosition": null,
     "date": "2026-09-28T10:07:21.852Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5047,8 +5048,7 @@
         "campus": "Main Campus",
         "date": "2026-09-28T10:07:21.852Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "72305371",
@@ -5067,6 +5067,7 @@
     "platPosition": null,
     "date": "2026-09-10T22:36:53.240Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -5075,8 +5076,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-09-10T22:36:53.240Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "143231051",
@@ -5095,6 +5095,7 @@
     "platPosition": null,
     "date": "2026-06-30T11:14:46.043Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5103,8 +5104,7 @@
         "campus": "Main Campus",
         "date": "2026-06-30T11:14:46.043Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "14",
@@ -5123,6 +5123,7 @@
     "platPosition": null,
     "date": "2026-06-21T20:17:39.074Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "Akoay",
@@ -5180,8 +5181,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-27T22:30:38.087Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "146589065",
@@ -5200,6 +5200,7 @@
     "platPosition": null,
     "date": "2026-09-10T22:35:20.060Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -5208,8 +5209,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-09-10T22:35:20.060Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "358750",
@@ -5228,6 +5228,7 @@
     "platPosition": null,
     "date": "2026-06-21T08:15:18.483Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5243,8 +5244,7 @@
         "campus": "Main Campus",
         "date": "2026-06-21T08:15:18.483Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "1347537",
@@ -5263,6 +5263,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "Akoay",
@@ -5292,8 +5293,7 @@
         "campus": "Main Campus",
         "date": "2026-11-03T16:26:27.562Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "61164979",
@@ -5312,6 +5312,7 @@
     "platPosition": null,
     "date": "2026-07-08T14:33:54.290Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5320,8 +5321,7 @@
         "campus": "Main Campus",
         "date": "2026-07-08T14:33:54.290Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "86650731",
@@ -5340,6 +5340,7 @@
     "platPosition": null,
     "date": "2026-07-08T14:33:00.541Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5348,8 +5349,7 @@
         "campus": "Main Campus",
         "date": "2026-07-08T14:33:00.541Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "146387767",
@@ -5368,6 +5368,7 @@
     "platPosition": null,
     "date": "2026-09-10T22:35:50.270Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -5383,8 +5384,7 @@
         "campus": "Main Campus",
         "date": "2026-11-06T11:31:09.710Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "112570522",
@@ -5403,6 +5403,7 @@
     "platPosition": null,
     "date": "2026-09-10T22:36:21.089Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -5411,8 +5412,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-09-10T22:36:21.089Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "77132030",
@@ -5431,6 +5431,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5439,8 +5440,7 @@
         "campus": "Main Campus",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "131475001",
@@ -5459,6 +5459,7 @@
     "platPosition": null,
     "date": "2026-06-28T15:38:21.687Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5474,8 +5475,7 @@
         "campus": "Main Campus",
         "date": "2026-11-07T06:45:30.000Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "5098465",
@@ -5494,6 +5494,7 @@
     "platPosition": null,
     "date": "2026-06-21T17:21:55.661Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5502,8 +5503,7 @@
         "campus": "Main Campus",
         "date": "2026-06-21T17:21:55.661Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "45622672",
@@ -5522,6 +5522,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "aldawg123",
@@ -5530,8 +5531,7 @@
         "campus": "",
         "date": "2026-06-17T01:42:23.658Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "80433444",
@@ -5550,6 +5550,7 @@
     "platPosition": null,
     "date": "2026-10-27T18:45:02.288Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5558,8 +5559,7 @@
         "campus": "Main Campus",
         "date": "2026-10-27T18:45:02.288Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "369294",
@@ -5578,6 +5578,7 @@
     "platPosition": null,
     "date": "2026-06-21T08:11:06.889Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -5586,8 +5587,7 @@
         "campus": "Main Campus",
         "date": "2026-06-21T08:11:06.889Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "13037894",
@@ -5606,6 +5606,7 @@
     "platPosition": null,
     "date": "2026-07-12T18:23:49.427Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5614,8 +5615,7 @@
         "campus": "Main Campus",
         "date": "2026-07-12T18:23:49.427Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "143308401",
@@ -5634,6 +5634,7 @@
     "platPosition": null,
     "date": "2026-06-29T08:58:44.904Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -5649,8 +5650,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-07-05T13:53:53.108Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "143332913",
@@ -5669,6 +5669,7 @@
     "platPosition": null,
     "date": "2026-08-29T15:23:42.848Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "IceRig",
@@ -5684,8 +5685,7 @@
         "campus": "Main Campus",
         "date": "2026-11-06T11:25:34.199Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "122299385",
@@ -5704,6 +5704,7 @@
     "platPosition": null,
     "date": "2026-06-21T18:36:34.655Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -5719,8 +5720,7 @@
         "campus": "Main Campus",
         "date": "2026-10-30T14:28:03.184Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "89886591",
@@ -5739,6 +5739,7 @@
     "platPosition": null,
     "date": "2026-06-26T16:10:40.525Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5775,8 +5776,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-30T19:11:33.306Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "3543219",
@@ -5795,6 +5795,7 @@
     "platPosition": null,
     "date": "2026-06-21T07:56:40.976Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -5831,8 +5832,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-30T17:36:44.448Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "186646",
@@ -5851,6 +5851,7 @@
     "platPosition": null,
     "date": "2026-10-11T14:27:42.458Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5859,8 +5860,7 @@
         "campus": "Main Campus",
         "date": "2026-10-11T14:27:42.458Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "393159",
@@ -5879,6 +5879,7 @@
     "platPosition": null,
     "date": "2026-07-29T08:34:11.469Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "Velonity",
@@ -5887,8 +5888,7 @@
         "campus": "Main Campus",
         "date": "2026-07-29T08:34:11.469Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "132698020",
@@ -5907,6 +5907,7 @@
     "platPosition": null,
     "date": "2026-07-11T15:23:21.556Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -5922,8 +5923,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-10-24T23:20:58.374Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "89269769",
@@ -5969,6 +5969,7 @@
     "platPosition": null,
     "date": "2026-10-30T10:52:21.923Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "fortenrique",
@@ -5984,8 +5985,7 @@
         "campus": "Main Campus",
         "date": "2026-10-30T14:34:32.629Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "131426183",
@@ -6004,6 +6004,7 @@
     "platPosition": null,
     "date": "2026-06-30T10:37:08.149Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6026,8 +6027,7 @@
         "campus": "Main Campus",
         "date": "2026-10-30T08:53:30.122Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "149725478",
@@ -6046,6 +6046,7 @@
     "platPosition": null,
     "date": "2026-10-12T20:33:36.845Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dudsiez404",
@@ -6061,8 +6062,7 @@
         "campus": "Main Campus",
         "date": "2026-10-30T08:53:18.993Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "65765662",
@@ -6081,6 +6081,7 @@
     "platPosition": null,
     "date": "2026-06-21T15:10:01.448Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -6096,8 +6097,7 @@
         "campus": "Main Campus",
         "date": "2026-06-21T15:10:01.448Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "56587109",
@@ -6116,6 +6116,7 @@
     "platPosition": null,
     "date": "2026-08-19T16:23:12.507Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6131,8 +6132,7 @@
         "campus": "Main Campus",
         "date": "2026-10-30T08:53:06.497Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "128665322",
@@ -6151,6 +6151,7 @@
     "platPosition": null,
     "date": "2026-06-21T18:26:55.114Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -6166,8 +6167,7 @@
         "campus": "Main Campus",
         "date": "2026-07-08T14:36:26.768Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "56302791",
@@ -6186,6 +6186,7 @@
     "platPosition": null,
     "date": "2026-07-01T22:52:30.075Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6194,8 +6195,7 @@
         "campus": "Main Campus",
         "date": "2026-07-01T22:52:30.075Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "56210242",
@@ -6214,6 +6214,7 @@
     "platPosition": null,
     "date": "2026-06-26T15:07:20.340Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "eelektrance",
@@ -6250,8 +6251,7 @@
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-07-05T17:41:56.523Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "93530247",
@@ -6270,6 +6270,7 @@
     "platPosition": null,
     "date": "2026-07-08T14:35:37.989Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6278,8 +6279,7 @@
         "campus": "Main Campus",
         "date": "2026-07-08T14:35:37.989Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "87257787",
@@ -6298,6 +6298,7 @@
     "platPosition": null,
     "date": "2026-07-08T14:34:44.920Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6306,8 +6307,7 @@
         "campus": "Main Campus",
         "date": "2026-07-08T14:34:44.920Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "142685157",
@@ -6326,6 +6326,7 @@
     "platPosition": null,
     "date": "2026-06-23T10:02:01.107Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -6341,8 +6342,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-06-28T18:09:41.053Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "5904109",
@@ -6361,6 +6361,7 @@
     "platPosition": null,
     "date": "2026-06-26T15:06:56.091Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6411,8 +6412,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-12T08:12:17.825Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "119124920",
@@ -6431,6 +6431,7 @@
     "platPosition": null,
     "date": "2026-07-08T14:36:11.687Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6439,8 +6440,7 @@
         "campus": "Main Campus",
         "date": "2026-07-08T14:36:11.687Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "126502545",
@@ -6459,6 +6459,7 @@
     "platPosition": null,
     "date": "2026-06-27T16:21:19.203Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6467,8 +6468,7 @@
         "campus": "Main Campus",
         "date": "2026-06-27T16:21:19.203Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "55520",
@@ -6487,6 +6487,7 @@
     "platPosition": null,
     "date": "2026-06-26T15:06:26.027Z",
     "campus": "",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "Akoay",
@@ -6537,8 +6538,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-12T08:09:47.031Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "13519",
@@ -6557,6 +6557,7 @@
     "platPosition": null,
     "date": "2026-06-26T15:05:57.518Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6614,8 +6615,7 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-12T08:07:03.701Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "149713396",
@@ -6715,6 +6715,7 @@
     "platPosition": null,
     "date": "2026-09-22T18:27:33.626Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "Lobster999",
@@ -6723,8 +6724,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-09-22T18:27:33.626Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "46570823",
@@ -6777,6 +6777,7 @@
     "platPosition": null,
     "date": "2026-11-12T12:31:46.875Z",
     "campus": "Davao Region Campus",
+    "listpercent": "77",
     "victorList": [
       {
         "name": "cosmopopz",
@@ -6785,8 +6786,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-11-12T12:31:46.875Z"
       }
-    ],
-    "listpercent": "77"
+    ]
   },
   {
     "id": "146508829",
@@ -6866,6 +6866,7 @@
     "platPosition": null,
     "date": "2026-09-12T19:00:54.784Z",
     "campus": "Main Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -6881,8 +6882,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-09-20T11:40:43.482Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "152252748",
@@ -7037,6 +7037,7 @@
     "platPosition": null,
     "date": "2026-11-03T12:02:15.264Z",
     "campus": "Davao Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "AliceMargatr0id",
@@ -7045,8 +7046,7 @@
         "campus": "Davao Region Campus",
         "date": "2026-11-03T12:02:15.264Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "143603952",
@@ -7126,6 +7126,7 @@
     "platPosition": null,
     "date": "2026-11-25T14:33:31.943Z",
     "campus": "Main Campus",
+    "listpercent": "87",
     "victorList": [
       {
         "name": "LightBlu",
@@ -7134,8 +7135,7 @@
         "campus": "Main Campus",
         "date": "2026-11-25T14:33:31.943Z"
       }
-    ],
-    "listpercent": "87"
+    ]
   },
   {
     "id": "151860493",
@@ -7195,6 +7195,7 @@
     "platPosition": null,
     "date": "2026-07-06T21:02:43.767Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sskazeye",
@@ -7217,8 +7218,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-10-31T19:45:56.482Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "62366541",
@@ -7503,6 +7503,7 @@
     "platPosition": null,
     "date": "2026-08-19T18:22:37.296Z",
     "campus": "Main Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -7511,8 +7512,7 @@
         "campus": "Main Campus",
         "date": "2026-08-19T18:22:37.296Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "132516414",
@@ -7531,6 +7531,7 @@
     "platPosition": null,
     "date": "2026-07-05T20:17:31.156Z",
     "campus": "Main Campus",
+    "listpercent": "64",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -7546,8 +7547,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-07-07T00:35:41.199Z"
       }
-    ],
-    "listpercent": "64"
+    ]
   },
   {
     "id": "141898656",
@@ -7600,6 +7600,7 @@
     "platPosition": null,
     "date": "2026-06-26T21:31:01.469Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -7615,8 +7616,7 @@
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-07-12T22:04:21.072Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "104369404",
@@ -7676,6 +7676,7 @@
     "platPosition": null,
     "date": "2026-07-11T14:55:53.606Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "daBlooKat121",
@@ -7691,8 +7692,7 @@
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-07-12T22:05:01.202Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "148129956",
@@ -7888,6 +7888,7 @@
     "platPosition": null,
     "date": "2026-06-26T19:24:04.615Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -7910,8 +7911,7 @@
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-07-12T22:06:09.028Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "134490520",
@@ -7930,6 +7930,7 @@
     "platPosition": null,
     "date": "2026-08-13T16:45:15.751Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "LightBlu",
@@ -7938,8 +7939,7 @@
         "campus": "Main Campus",
         "date": "2026-08-13T16:45:15.751Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "128679516",
@@ -8122,6 +8122,7 @@
     "platPosition": null,
     "date": "2026-08-21T11:52:49.617Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -8130,8 +8131,7 @@
         "campus": "Main Campus",
         "date": "2026-08-21T11:52:49.617Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "140948744",
@@ -8314,6 +8314,7 @@
     "platPosition": null,
     "date": "2026-09-24T17:57:58.999Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "Lobster999",
@@ -8322,8 +8323,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-09-24T17:57:58.999Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "141601536",
@@ -8397,6 +8397,7 @@
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "sSeanyboii",
@@ -8419,8 +8420,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-10-31T19:46:40.768Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "143193238",
@@ -8439,6 +8439,7 @@
     "platPosition": null,
     "date": "2026-06-21T21:07:20.576Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -8461,8 +8462,7 @@
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-08-08T22:30:03.339Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "140148900",
@@ -8673,6 +8673,7 @@
     "platPosition": null,
     "date": "2026-10-24T20:34:36.950Z",
     "campus": "Western Visayas Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "fortenrique",
@@ -8695,8 +8696,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-10-31T19:47:17.956Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "143250790",
@@ -8804,6 +8804,7 @@
     "platPosition": null,
     "date": "2026-06-29T20:49:13.291Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "dibless",
@@ -8826,8 +8827,7 @@
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-07-12T22:13:16.444Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "108062313",
@@ -8915,6 +8915,33 @@
         "video": "https://www.youtube.com/embed/ed3_DqV94Hs",
         "campus": "Main Campus",
         "date": "2026-11-17T13:04:10.376Z"
+      }
+    ]
+  },
+  {
+    "id": "60260038",
+    "rank": 63,
+    "name": "3SH is Dead",
+    "creator": "UFokinWotM8",
+    "verifier": "Fortnitekid420",
+    "diff": "",
+    "face": "",
+    "img": "https://img.youtube.com/vi/uZtfC442PpI/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/uZtfC442PpI",
+    "listType": "challenge",
+    "rawTier": 0,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-12-03T22:10:15.517Z",
+    "campus": "Zamboanga Peninsula Region Campus",
+    "victorList": [
+      {
+        "name": "Fortnitekid420",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/uZtfC442PpI",
+        "campus": "Zamboanga Peninsula Region Campus",
+        "date": "2026-12-03T22:10:15.517Z"
       }
     ]
   }
