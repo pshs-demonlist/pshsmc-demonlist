@@ -2212,7 +2212,7 @@
     "img": "https://i.ytimg.com/vi/ziHvsAriE3s/hqdefault.jpg",
     "video": "https://www.youtube.com/embed/jESMjFcXTv8",
     "listType": "demon",
-    "rawTier": 16.61,
+    "rawTier": 16.6,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -3087,7 +3087,7 @@
     "img": "https://geometrygames.io/cache/data/image/geometry-dash-nine-circles-m192x108.webp",
     "video": "https://www.youtube.com/embed/DO36t7DV0ec",
     "listType": "demon",
-    "rawTier": 11.15,
+    "rawTier": 11.16,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -3213,7 +3213,7 @@
     "img": "https://img.youtube.com/vi/8KGlpZcMNBA/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/8KGlpZcMNBA",
     "listType": "demon",
-    "rawTier": 11.05,
+    "rawTier": 11.07,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -4459,7 +4459,7 @@
     "img": "https://img.youtube.com/vi/2P4kiEhcjKs/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
     "listType": "demon",
-    "rawTier": 4.11,
+    "rawTier": 4.1,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -5005,7 +5005,7 @@
     "img": "https://img.youtube.com/vi/oZunVt2NOIo/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/oZunVt2NOIo",
     "listType": "demon",
-    "rawTier": 2.88,
+    "rawTier": 2.89,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -5194,7 +5194,7 @@
     "img": "https://img.youtube.com/vi/VRtkdJXRsJQ/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/VRtkdJXRsJQ",
     "listType": "demon",
-    "rawTier": 2.74,
+    "rawTier": 2.75,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -5963,7 +5963,7 @@
     "img": "https://img.youtube.com/vi/48cXVR6oSvk/mqdefault.jpg",
     "video": "https://www.youtube.com/embed/48cXVR6oSvk",
     "listType": "demon",
-    "rawTier": 1.62,
+    "rawTier": 1.63,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -6645,8 +6645,35 @@
     ]
   },
   {
-    "id": "55637201",
+    "id": "60260038",
     "rank": 2,
+    "name": "3SH is Dead",
+    "creator": "UFokinWotM8",
+    "verifier": "Fortnitekid420",
+    "diff": "Extreme Challenge",
+    "face": "https://gdladder.com/images/demon_logos/extreme_128.webp",
+    "img": "https://img.youtube.com/vi/uZtfC442PpI/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/uZtfC442PpI",
+    "listType": "challenge",
+    "rawTier": 26.33,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-12-03T22:10:15.517Z",
+    "campus": "Zamboanga Peninsula Region Campus",
+    "victorList": [
+      {
+        "name": "Fortnitekid420",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/uZtfC442PpI",
+        "campus": "Zamboanga Peninsula Region Campus",
+        "date": "2026-12-03T22:10:15.517Z"
+      }
+    ]
+  },
+  {
+    "id": "55637201",
+    "rank": 3,
     "name": "D",
     "creator": "BoBoBoBoBoBoBo",
     "verifier": "wkwo1",
@@ -6673,7 +6700,7 @@
   },
   {
     "id": "144715111",
-    "rank": 3,
+    "rank": 4,
     "name": "Elementary for Aleph",
     "creator": "Fortnitekid420",
     "verifier": "Fortnitekid420",
@@ -6700,7 +6727,7 @@
   },
   {
     "id": "133438044",
-    "rank": 4,
+    "rank": 5,
     "name": "Shitty Britney No Sclears",
     "creator": "ATMNalywhy",
     "verifier": "Lobster999",
@@ -6728,7 +6755,7 @@
   },
   {
     "id": "46570823",
-    "rank": 5,
+    "rank": 6,
     "name": "Funk God",
     "creator": "sizzli",
     "verifier": "wkwo1",
@@ -6762,7 +6789,7 @@
   },
   {
     "id": "128859490",
-    "rank": 6,
+    "rank": 7,
     "name": "Beecat",
     "creator": "CelestialCat",
     "verifier": "cosmopopz",
@@ -6790,7 +6817,7 @@
   },
   {
     "id": "146508829",
-    "rank": 7,
+    "rank": 8,
     "name": "wave challenge 8",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -6824,7 +6851,7 @@
   },
   {
     "id": "124986701",
-    "rank": 8,
+    "rank": 9,
     "name": "Cotton Candy",
     "creator": "AntiprimeGD",
     "verifier": "Fortnitekid420",
@@ -6851,7 +6878,7 @@
   },
   {
     "id": "121969801",
-    "rank": 9,
+    "rank": 10,
     "name": "Shitty TS2",
     "creator": "Machu0624",
     "verifier": "sSeanyboii",
@@ -6886,7 +6913,7 @@
   },
   {
     "id": "152252748",
-    "rank": 10,
+    "rank": 11,
     "name": "sailent clubburger",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -6920,7 +6947,7 @@
   },
   {
     "id": "152427821",
-    "rank": 11,
+    "rank": 12,
     "name": "MesmEZrised",
     "creator": "Fortnitekid420",
     "verifier": "Fortnitekid420",
@@ -6947,7 +6974,7 @@
   },
   {
     "id": "75010253",
-    "rank": 12,
+    "rank": 13,
     "name": "Schabernack Chamber",
     "creator": "bomf",
     "verifier": "ModeraGD",
@@ -6988,7 +7015,7 @@
   },
   {
     "id": "150379952",
-    "rank": 13,
+    "rank": 14,
     "name": "taco bell",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -7022,7 +7049,7 @@
   },
   {
     "id": "86935458",
-    "rank": 14,
+    "rank": 15,
     "name": "A Final Memorial (coin route)",
     "creator": "ItzKiba",
     "verifier": "AliceMargatr0id",
@@ -7050,7 +7077,7 @@
   },
   {
     "id": "143603952",
-    "rank": 15,
+    "rank": 16,
     "name": "mmmmw",
     "creator": "wkwo1",
     "verifier": "wkwo1",
@@ -7084,7 +7111,7 @@
   },
   {
     "id": "120314027",
-    "rank": 16,
+    "rank": 17,
     "name": "Samsung Washing Mach",
     "creator": "skyh3ros",
     "verifier": "ModeraGD",
@@ -7111,7 +7138,7 @@
   },
   {
     "id": "150019807",
-    "rank": 17,
+    "rank": 18,
     "name": "Potato cooker",
     "creator": "MagnusHMgd",
     "verifier": "LightBlu",
@@ -7139,7 +7166,7 @@
   },
   {
     "id": "151860493",
-    "rank": 18,
+    "rank": 19,
     "name": "Hard Challenge",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -7180,7 +7207,7 @@
   },
   {
     "id": "91194999",
-    "rank": 19,
+    "rank": 20,
     "name": "LGBT",
     "creator": "lexycat",
     "verifier": "sskazeye",
@@ -7222,7 +7249,7 @@
   },
   {
     "id": "62366541",
-    "rank": 20,
+    "rank": 21,
     "name": "diamond blade end",
     "creator": "Bubbafish1",
     "verifier": "LightBlu",
@@ -7277,7 +7304,7 @@
   },
   {
     "id": "151707218",
-    "rank": 21,
+    "rank": 22,
     "name": "LEADS DESTINATION",
     "creator": "KowaretaGablor",
     "verifier": "LeadEightyTwo",
@@ -7325,7 +7352,7 @@
   },
   {
     "id": "63400900",
-    "rank": 22,
+    "rank": 23,
     "name": "Heartbeat mini wave",
     "creator": "hiyouhavepolio",
     "verifier": "LightBlu",
@@ -7352,7 +7379,7 @@
   },
   {
     "id": "143391818",
-    "rank": 23,
+    "rank": 24,
     "name": "3x 360fps FP",
     "creator": "Lightblu",
     "verifier": "Lobster999",
@@ -7386,7 +7413,7 @@
   },
   {
     "id": "69462216",
-    "rank": 24,
+    "rank": 25,
     "name": "Necromantic Forest",
     "creator": "NineDice",
     "verifier": "ModeraGD",
@@ -7420,7 +7447,7 @@
   },
   {
     "id": "150351147",
-    "rank": 25,
+    "rank": 26,
     "name": "Kwah",
     "creator": "Lobster999",
     "verifier": "Lobster999",
@@ -7454,7 +7481,7 @@
   },
   {
     "id": "117514744",
-    "rank": 26,
+    "rank": 27,
     "name": "CaolanPlazGD Challe",
     "creator": "spampurel",
     "verifier": "ModeraGD",
@@ -7488,7 +7515,7 @@
   },
   {
     "id": "55367155",
-    "rank": 27,
+    "rank": 28,
     "name": "Shitty Sonic Wave",
     "creator": "AcropolisBoy",
     "verifier": "sSeanyboii",
@@ -7516,7 +7543,7 @@
   },
   {
     "id": "132516414",
-    "rank": 28,
+    "rank": 29,
     "name": "Sakupen Nerfles",
     "creator": "vortrox",
     "verifier": "sSeanyboii",
@@ -7551,7 +7578,7 @@
   },
   {
     "id": "141898656",
-    "rank": 29,
+    "rank": 30,
     "name": "wave challenge 5",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -7585,7 +7612,7 @@
   },
   {
     "id": "143545594",
-    "rank": 30,
+    "rank": 31,
     "name": "Content Farming",
     "creator": "dibless",
     "verifier": "dibless",
@@ -7620,7 +7647,7 @@
   },
   {
     "id": "104369404",
-    "rank": 31,
+    "rank": 32,
     "name": "MaybeWavy",
     "creator": "VRTZE",
     "verifier": "ModeraGD",
@@ -7661,7 +7688,7 @@
   },
   {
     "id": "144618661",
-    "rank": 32,
+    "rank": 33,
     "name": "Ninebreaker",
     "creator": "daBlooKat121",
     "verifier": "daBlooKat121",
@@ -7696,7 +7723,7 @@
   },
   {
     "id": "148129956",
-    "rank": 33,
+    "rank": 34,
     "name": "Elysian",
     "creator": "ModeraGD",
     "verifier": "ModeraGD",
@@ -7723,7 +7750,7 @@
   },
   {
     "id": "145584371",
-    "rank": 34,
+    "rank": 35,
     "name": "wave challenge 7",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -7757,7 +7784,7 @@
   },
   {
     "id": "143523674",
-    "rank": 35,
+    "rank": 36,
     "name": "zoink thingy",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -7791,7 +7818,7 @@
   },
   {
     "id": "137699339",
-    "rank": 36,
+    "rank": 37,
     "name": "Eurorave Challenge",
     "creator": "dibless",
     "verifier": "dibless",
@@ -7832,7 +7859,7 @@
   },
   {
     "id": "140202797",
-    "rank": 37,
+    "rank": 38,
     "name": "Nasr City",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -7873,7 +7900,7 @@
   },
   {
     "id": "143536349",
-    "rank": 38,
+    "rank": 39,
     "name": "Deadlocked 1p5x",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -7915,7 +7942,7 @@
   },
   {
     "id": "134490520",
-    "rank": 39,
+    "rank": 40,
     "name": "Shitty Silent Silhouette",
     "creator": "GILD56",
     "verifier": "LightBlu",
@@ -7943,7 +7970,7 @@
   },
   {
     "id": "128679516",
-    "rank": 40,
+    "rank": 41,
     "name": "wave challenge 1",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -7984,7 +8011,7 @@
   },
   {
     "id": "133024591",
-    "rank": 41,
+    "rank": 42,
     "name": "wave challenge 2",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -8025,7 +8052,7 @@
   },
   {
     "id": "141277411",
-    "rank": 42,
+    "rank": 43,
     "name": "Abbasiya",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -8066,7 +8093,7 @@
   },
   {
     "id": "129931602",
-    "rank": 43,
+    "rank": 44,
     "name": "Weathrr grrl",
     "creator": "ModeraGD",
     "verifier": "ModeraGD",
@@ -8107,7 +8134,7 @@
   },
   {
     "id": "144238026",
-    "rank": 44,
+    "rank": 45,
     "name": "Shitty Cycles X",
     "creator": "GILD56",
     "verifier": "sSeanyboii",
@@ -8135,7 +8162,7 @@
   },
   {
     "id": "140948744",
-    "rank": 45,
+    "rank": 46,
     "name": "Maadi",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -8176,7 +8203,7 @@
   },
   {
     "id": "48382858",
-    "rank": 46,
+    "rank": 47,
     "name": "WAVE CHALLENGE BUFF",
     "creator": "MangekyouGaming",
     "verifier": "aldawg123",
@@ -8217,7 +8244,7 @@
   },
   {
     "id": "141442369",
-    "rank": 47,
+    "rank": 48,
     "name": "Ramses",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -8258,7 +8285,7 @@
   },
   {
     "id": "88430438",
-    "rank": 48,
+    "rank": 49,
     "name": "SLOWAVE",
     "creator": "RaynoXx",
     "verifier": "aldawg123",
@@ -8299,7 +8326,7 @@
   },
   {
     "id": "86175869",
-    "rank": 49,
+    "rank": 50,
     "name": "Limbo Keys",
     "creator": "Mindcap",
     "verifier": "Lobster999",
@@ -8327,7 +8354,7 @@
   },
   {
     "id": "141601536",
-    "rank": 50,
+    "rank": 51,
     "name": "Shubra",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -8382,7 +8409,7 @@
   },
   {
     "id": "142055246",
-    "rank": 51,
+    "rank": 52,
     "name": "the tourist",
     "creator": "wavical",
     "verifier": "sSeanyboii",
@@ -8424,7 +8451,7 @@
   },
   {
     "id": "143193238",
-    "rank": 52,
+    "rank": 53,
     "name": "Yes Machine end",
     "creator": "dibless",
     "verifier": "dibless",
@@ -8466,7 +8493,7 @@
   },
   {
     "id": "140148900",
-    "rank": 53,
+    "rank": 54,
     "name": "Padwurk",
     "creator": "dibless",
     "verifier": "dibless",
@@ -8514,7 +8541,7 @@
   },
   {
     "id": "143250512",
-    "rank": 54,
+    "rank": 55,
     "name": "ws",
     "creator": "dibless",
     "verifier": "dibless",
@@ -8555,7 +8582,7 @@
   },
   {
     "id": "151551131",
-    "rank": 55,
+    "rank": 56,
     "name": "D block shenanigans",
     "creator": "someerando",
     "verifier": "someerando",
@@ -8603,7 +8630,7 @@
   },
   {
     "id": "141063347",
-    "rank": 56,
+    "rank": 57,
     "name": "Margarinepotato",
     "creator": "eelektrance",
     "verifier": "eelektrance",
@@ -8658,7 +8685,7 @@
   },
   {
     "id": "38259302",
-    "rank": 57,
+    "rank": 58,
     "name": "Decode Wave 10x",
     "creator": "Tenechit",
     "verifier": "fortenrique",
@@ -8700,7 +8727,7 @@
   },
   {
     "id": "143250790",
-    "rank": 58,
+    "rank": 59,
     "name": "ws 2",
     "creator": "dibless",
     "verifier": "dibless",
@@ -8741,7 +8768,7 @@
   },
   {
     "id": "143385344",
-    "rank": 59,
+    "rank": 60,
     "name": "consisSONcy",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -8789,7 +8816,7 @@
   },
   {
     "id": "139324232",
-    "rank": 60,
+    "rank": 61,
     "name": "mYsTeRy MaNsIoN",
     "creator": "dibless3",
     "verifier": "dibless",
@@ -8831,7 +8858,7 @@
   },
   {
     "id": "108062313",
-    "rank": 61,
+    "rank": 62,
     "name": "1 second hell",
     "creator": "FoldedZero",
     "verifier": "ModeraGD",
@@ -8865,7 +8892,7 @@
   },
   {
     "id": "151687947",
-    "rank": 62,
+    "rank": 63,
     "name": "1 cps",
     "creator": "IceRig",
     "verifier": "IceRig",
@@ -8915,33 +8942,6 @@
         "video": "https://www.youtube.com/embed/ed3_DqV94Hs",
         "campus": "Main Campus",
         "date": "2026-11-17T13:04:10.376Z"
-      }
-    ]
-  },
-  {
-    "id": "60260038",
-    "rank": 63,
-    "name": "3SH is Dead",
-    "creator": "UFokinWotM8",
-    "verifier": "Fortnitekid420",
-    "diff": "",
-    "face": "",
-    "img": "https://img.youtube.com/vi/uZtfC442PpI/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/uZtfC442PpI",
-    "listType": "challenge",
-    "rawTier": 0,
-    "aredlPlacement": null,
-    "aredlRank": null,
-    "platPosition": null,
-    "date": "2026-12-03T22:10:15.517Z",
-    "campus": "Zamboanga Peninsula Region Campus",
-    "victorList": [
-      {
-        "name": "Fortnitekid420",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/uZtfC442PpI",
-        "campus": "Zamboanga Peninsula Region Campus",
-        "date": "2026-12-03T22:10:15.517Z"
       }
     ]
   }
