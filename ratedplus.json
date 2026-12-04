@@ -122,8 +122,8 @@
         "date": "2026-06-17T01:42:23.658Z"
       }
     ],
-    "ratedPlusTier": 32.98,
-    "ratedPlusSourceTier": 32.98,
+    "ratedPlusTier": 32.96,
+    "ratedPlusSourceTier": 32.96,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -154,9 +154,9 @@
         "date": "2026-07-04T12:38:35.050Z"
       }
     ],
-    "ratedPlusTier": 32.98,
+    "ratedPlusTier": 32.96,
     "ratedPlusSourceTier": 32.98,
-    "ratedPlusTierSource": "GDDL Precise Tier",
+    "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
   {
@@ -1106,7 +1106,7 @@
       }
     ],
     "ratedPlusTier": 21.76,
-    "ratedPlusSourceTier": 21.77,
+    "ratedPlusSourceTier": 21.78,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -3058,7 +3058,7 @@
     "img": "https://i.ytimg.com/vi/ziHvsAriE3s/hqdefault.jpg",
     "video": "https://www.youtube.com/embed/jESMjFcXTv8",
     "listType": "demon",
-    "rawTier": 16.61,
+    "rawTier": 16.6,
     "platPosition": null,
     "date": "2026-06-22T23:54:32.516Z",
     "campus": "",
@@ -3115,7 +3115,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 16.61,
+    "ratedPlusSourceTier": 16.6,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -3981,7 +3981,7 @@
     "img": "https://geometrygames.io/cache/data/image/geometry-dash-nine-circles-m192x108.webp",
     "video": "https://www.youtube.com/embed/DO36t7DV0ec",
     "listType": "demon",
-    "rawTier": 11.15,
+    "rawTier": 11.16,
     "platPosition": null,
     "date": "2026-06-23T14:06:11.955Z",
     "campus": "",
@@ -4031,7 +4031,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 11.15,
+    "ratedPlusSourceTier": 11.16,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -4111,7 +4111,7 @@
     "img": "https://img.youtube.com/vi/8KGlpZcMNBA/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/8KGlpZcMNBA",
     "listType": "demon",
-    "rawTier": 11.05,
+    "rawTier": 11.07,
     "platPosition": null,
     "date": "2026-08-29T22:20:29.464Z",
     "campus": "Main Campus",
@@ -4126,7 +4126,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 11.05,
+    "ratedPlusSourceTier": 11.07,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -5421,38 +5421,8 @@
     "ratedPlusLength": null
   },
   {
-    "id": "92270379",
-    "rank": 147,
-    "name": "Hello Fitzgerald",
-    "creator": "Vortrox",
-    "verifier": "Riggonentry",
-    "diff": "Easy Demon",
-    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
-    "img": "https://img.youtube.com/vi/2P4kiEhcjKs/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
-    "listType": "demon",
-    "rawTier": 4.11,
-    "platPosition": null,
-    "date": "2026-10-31T14:22:31.187Z",
-    "campus": "Western Visayas Campus",
-    "listpercent": "100",
-    "victorList": [
-      {
-        "name": "Riggonentry",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
-        "campus": "Western Visayas Campus",
-        "date": "2026-10-31T14:22:31.187Z"
-      }
-    ],
-    "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 4.11,
-    "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
-    "ratedPlusLength": null
-  },
-  {
     "id": "2997354",
-    "rank": 148,
+    "rank": 147,
     "name": "DeCode",
     "creator": "Rek3dge",
     "verifier": "dibless",
@@ -5498,6 +5468,36 @@
     ],
     "ratedPlusTier": 2.79,
     "ratedPlusSourceTier": 4.11,
+    "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
+    "ratedPlusLength": null
+  },
+  {
+    "id": "92270379",
+    "rank": 148,
+    "name": "Hello Fitzgerald",
+    "creator": "Vortrox",
+    "verifier": "Riggonentry",
+    "diff": "Easy Demon",
+    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
+    "img": "https://img.youtube.com/vi/2P4kiEhcjKs/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
+    "listType": "demon",
+    "rawTier": 4.1,
+    "platPosition": null,
+    "date": "2026-10-31T14:22:31.187Z",
+    "campus": "Western Visayas Campus",
+    "listpercent": "100",
+    "victorList": [
+      {
+        "name": "Riggonentry",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
+        "campus": "Western Visayas Campus",
+        "date": "2026-10-31T14:22:31.187Z"
+      }
+    ],
+    "ratedPlusTier": 2.79,
+    "ratedPlusSourceTier": 4.1,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -5956,7 +5956,7 @@
     "img": "https://img.youtube.com/vi/oZunVt2NOIo/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/oZunVt2NOIo",
     "listType": "demon",
-    "rawTier": 2.88,
+    "rawTier": 2.89,
     "platPosition": null,
     "date": "2026-11-23T09:18:09.766Z",
     "campus": "Main Campus",
@@ -5971,7 +5971,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 2.88,
+    "ratedPlusSourceTier": 2.89,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -6155,7 +6155,7 @@
     "img": "https://img.youtube.com/vi/VRtkdJXRsJQ/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/VRtkdJXRsJQ",
     "listType": "demon",
-    "rawTier": 2.74,
+    "rawTier": 2.75,
     "platPosition": null,
     "date": "2026-09-10T22:35:20.060Z",
     "campus": "Ilocos Region Campus",
@@ -6169,8 +6169,8 @@
         "date": "2026-09-10T22:35:20.060Z"
       }
     ],
-    "ratedPlusTier": 2.74,
-    "ratedPlusSourceTier": 2.74,
+    "ratedPlusTier": 2.75,
+    "ratedPlusSourceTier": 2.75,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -7065,7 +7065,7 @@
     "img": "https://img.youtube.com/vi/48cXVR6oSvk/mqdefault.jpg",
     "video": "https://www.youtube.com/embed/48cXVR6oSvk",
     "listType": "demon",
-    "rawTier": 1.62,
+    "rawTier": 1.63,
     "platPosition": null,
     "date": "2026-10-30T10:52:21.923Z",
     "campus": "Western Visayas Campus",
@@ -7086,8 +7086,8 @@
         "date": "2026-10-30T14:34:32.629Z"
       }
     ],
-    "ratedPlusTier": 1.62,
-    "ratedPlusSourceTier": 1.62,
+    "ratedPlusTier": 1.63,
+    "ratedPlusSourceTier": 1.63,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
