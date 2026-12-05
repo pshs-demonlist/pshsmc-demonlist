@@ -423,7 +423,8 @@
         "campus": "Davao Region Campus",
         "date": "2026-11-19T10:35:03.674Z"
       }
-    ]
+    ],
+    "listpercent": "65"
   },
   {
     "id": "95355264",
@@ -611,7 +612,8 @@
         "campus": "Central Visayas Campus",
         "date": "2026-12-02T11:01:19.820Z"
       }
-    ]
+    ],
+    "listpercent": "70"
   },
   {
     "id": "10565740",
@@ -1751,7 +1753,8 @@
         "campus": "Western Visayas Campus",
         "date": "2026-12-01T10:08:51.815Z"
       }
-    ]
+    ],
+    "listpercent": "66"
   },
   {
     "id": "80575901",
@@ -5950,7 +5953,8 @@
         "campus": "Western Visayas Campus",
         "date": "2026-11-19T13:30:15.522Z"
       }
-    ]
+    ],
+    "listpercent": "80"
   },
   {
     "id": "848722",
