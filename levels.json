@@ -1315,36 +1315,8 @@
     ]
   },
   {
-    "id": "125881154",
-    "rank": 42,
-    "name": "cataclysm",
-    "creator": "mbedsun",
-    "verifier": "fortenrique",
-    "diff": "Extreme Demon",
-    "face": "https://gdladder.com/images/demon_logos/extreme_128.webp",
-    "img": "https://img.youtube.com/vi/MLnVBdkfFeI/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/MLnVBdkfFeI",
-    "listType": "demon",
-    "rawTier": 2.79,
-    "aredlPlacement": 1537,
-    "aredlRank": 1537,
-    "platPosition": null,
-    "date": "2026-11-05T10:20:58.378Z",
-    "campus": "Western Visayas Campus",
-    "listpercent": "100",
-    "victorList": [
-      {
-        "name": "fortenrique",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/MLnVBdkfFeI",
-        "campus": "Western Visayas Campus",
-        "date": "2026-11-05T10:20:58.378Z"
-      }
-    ]
-  },
-  {
     "id": "119732476",
-    "rank": 43,
+    "rank": 42,
     "name": "IGAKU",
     "creator": "ReymundoTK",
     "verifier": "sskazeye",
@@ -1372,7 +1344,7 @@
   },
   {
     "id": "85972099",
-    "rank": 44,
+    "rank": 43,
     "name": "Shotgun",
     "creator": "Lofu",
     "verifier": "ModeraGD",
@@ -1400,7 +1372,7 @@
   },
   {
     "id": "61910810",
-    "rank": 45,
+    "rank": 44,
     "name": "TANTRUM",
     "creator": "DanZmeN",
     "verifier": "cosmopopz",
@@ -1428,7 +1400,7 @@
   },
   {
     "id": "127135884",
-    "rank": 46,
+    "rank": 45,
     "name": "Fun Friday",
     "creator": "Zeronium",
     "verifier": "Lobster999",
@@ -1456,7 +1428,7 @@
   },
   {
     "id": "119259720",
-    "rank": 47,
+    "rank": 46,
     "name": "Without U",
     "creator": "NoobyPro27",
     "verifier": "cosmopopz",
@@ -1484,7 +1456,7 @@
   },
   {
     "id": "56916170",
-    "rank": 48,
+    "rank": 47,
     "name": "Bang Gang (2P)",
     "creator": "Danzmen",
     "verifier": "AliceMargatr0id",
@@ -1512,7 +1484,7 @@
   },
   {
     "id": "138356396",
-    "rank": 49,
+    "rank": 48,
     "name": "BRUTAL",
     "creator": "Tshack",
     "verifier": "Fortnitekid420",
@@ -1561,7 +1533,7 @@
   },
   {
     "id": "76196489",
-    "rank": 50,
+    "rank": 49,
     "name": "troll level",
     "creator": "lexycat",
     "verifier": "AliceMargatr0id",
@@ -1589,7 +1561,7 @@
   },
   {
     "id": "81148582",
-    "rank": 51,
+    "rank": 50,
     "name": "Sweater Weather",
     "creator": "VelYT",
     "verifier": "IceRig",
@@ -1631,7 +1603,7 @@
   },
   {
     "id": "61079355",
-    "rank": 52,
+    "rank": 51,
     "name": "Acu",
     "creator": "neigefeu",
     "verifier": "voxigmd",
@@ -1736,7 +1708,7 @@
   },
   {
     "id": "114933189",
-    "rank": 53,
+    "rank": 52,
     "name": "Through The Decay",
     "creator": "Sparktwo",
     "verifier": "IceRig",
@@ -1764,7 +1736,7 @@
   },
   {
     "id": "2374518",
-    "rank": 54,
+    "rank": 53,
     "name": "Red World",
     "creator": "saRy & NePtunE",
     "verifier": "LeadEightyTwo",
@@ -1792,7 +1764,7 @@
   },
   {
     "id": "80575901",
-    "rank": 55,
+    "rank": 54,
     "name": "in canon",
     "creator": "cordeaux",
     "verifier": "AliceMargatr0id",
@@ -1820,7 +1792,7 @@
   },
   {
     "id": "23298409",
-    "rank": 56,
+    "rank": 55,
     "name": "Duelo Maestro",
     "creator": "Nacho21",
     "verifier": "AliceMargatr0id",
@@ -1848,7 +1820,7 @@
   },
   {
     "id": "14145098",
-    "rank": 57,
+    "rank": 56,
     "name": "Invisible Deadlocked",
     "creator": "KrMaL",
     "verifier": "sSeanyboii",
@@ -1890,7 +1862,7 @@
   },
   {
     "id": "61137742",
-    "rank": 58,
+    "rank": 57,
     "name": "Leyak",
     "creator": "EnZore",
     "verifier": "sskazeye",
@@ -1925,7 +1897,7 @@
   },
   {
     "id": "102265892",
-    "rank": 59,
+    "rank": 58,
     "name": "Sonic Wave Unlimited",
     "creator": "zNotNinja",
     "verifier": "IceRig",
@@ -1953,7 +1925,7 @@
   },
   {
     "id": "59626284",
-    "rank": 60,
+    "rank": 59,
     "name": "Future Funk II",
     "creator": "JonathanGD",
     "verifier": "Lobster999",
@@ -1981,7 +1953,7 @@
   },
   {
     "id": "5155022",
-    "rank": 61,
+    "rank": 60,
     "name": "Acropolis",
     "creator": "Zobros",
     "verifier": "dibless",
@@ -2051,7 +2023,7 @@
   },
   {
     "id": "82824219",
-    "rank": 62,
+    "rank": 61,
     "name": "MikuMikuMikuMiku",
     "creator": "OddMod",
     "verifier": "sskazeye",
@@ -2086,7 +2058,7 @@
   },
   {
     "id": "15395840",
-    "rank": 63,
+    "rank": 62,
     "name": "Night Terrors",
     "creator": "Hinds",
     "verifier": "Lobster999",
@@ -2114,7 +2086,7 @@
   },
   {
     "id": "13437081",
-    "rank": 64,
+    "rank": 63,
     "name": "Firewall",
     "creator": "Hinds",
     "verifier": "AliceMargatr0id",
@@ -2142,7 +2114,7 @@
   },
   {
     "id": "9145341",
-    "rank": 65,
+    "rank": 64,
     "name": "8o",
     "creator": "Zobros",
     "verifier": "ModeraGD",
@@ -2170,7 +2142,7 @@
   },
   {
     "id": "4706930",
-    "rank": 66,
+    "rank": 65,
     "name": "Supersonic",
     "creator": "ZenthicAlpha",
     "verifier": "voxigmd",
@@ -2179,7 +2151,7 @@
     "img": "https://img.youtube.com/vi/-xPpxeT3jrk/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/-xPpxeT3jrk",
     "listType": "demon",
-    "rawTier": 16.88,
+    "rawTier": 16.87,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -2205,7 +2177,7 @@
   },
   {
     "id": "27655282",
-    "rank": 67,
+    "rank": 66,
     "name": "Kuiper",
     "creator": "GD Quasar",
     "verifier": "LightBlu",
@@ -2240,7 +2212,7 @@
   },
   {
     "id": "60619762",
-    "rank": 68,
+    "rank": 67,
     "name": "Denouement",
     "creator": "SYNACTIVE GD",
     "verifier": "aldawg123",
@@ -2310,7 +2282,7 @@
   },
   {
     "id": "72240540",
-    "rank": 69,
+    "rank": 68,
     "name": "Super Mario Wave",
     "creator": "Toma36",
     "verifier": "Lobster999",
@@ -2338,7 +2310,7 @@
   },
   {
     "id": "7054561",
-    "rank": 70,
+    "rank": 69,
     "name": "Poltergeist",
     "creator": "AndromedaGMD",
     "verifier": "sadboi202",
@@ -2394,7 +2366,7 @@
   },
   {
     "id": "5232805",
-    "rank": 71,
+    "rank": 70,
     "name": "Death Note",
     "creator": "Ruf",
     "verifier": "Lobster999",
@@ -2422,7 +2394,7 @@
   },
   {
     "id": "56568010",
-    "rank": 72,
+    "rank": 71,
     "name": "Magma Bound",
     "creator": "ScorchVx",
     "verifier": "dibless",
@@ -2457,7 +2429,7 @@
   },
   {
     "id": "4957691",
-    "rank": 73,
+    "rank": 72,
     "name": "Windy Landscape",
     "creator": "WOOGI1411",
     "verifier": "daBlooKat121",
@@ -2506,7 +2478,7 @@
   },
   {
     "id": "47620786",
-    "rank": 74,
+    "rank": 73,
     "name": "CraZy II",
     "creator": "DavJT",
     "verifier": "IceRig",
@@ -2555,7 +2527,7 @@
   },
   {
     "id": "58570720",
-    "rank": 75,
+    "rank": 74,
     "name": "1929",
     "creator": "Lfritz",
     "verifier": "cosmopopz",
@@ -2583,7 +2555,7 @@
   },
   {
     "id": "4545425",
-    "rank": 76,
+    "rank": 75,
     "name": "Stalemate",
     "creator": "Nox",
     "verifier": "IceRig",
@@ -2618,7 +2590,7 @@
   },
   {
     "id": "89749730",
-    "rank": 77,
+    "rank": 76,
     "name": "Sound Boon Machine",
     "creator": "Slayerkirb",
     "verifier": "Lobster999",
@@ -2646,7 +2618,7 @@
   },
   {
     "id": "10312917",
-    "rank": 78,
+    "rank": 77,
     "name": "Sharp Minor",
     "creator": "Giron",
     "verifier": "AliceMargatr0id",
@@ -2681,7 +2653,7 @@
   },
   {
     "id": "43945511",
-    "rank": 79,
+    "rank": 78,
     "name": "Game Time",
     "creator": "SimilarAMZ",
     "verifier": "LeadEightyTwo",
@@ -2709,7 +2681,7 @@
   },
   {
     "id": "38005686",
-    "rank": 80,
+    "rank": 79,
     "name": "I Cant Fix You",
     "creator": "ironIngot",
     "verifier": "ModeraGD",
@@ -2737,7 +2709,7 @@
   },
   {
     "id": "19564763",
-    "rank": 81,
+    "rank": 80,
     "name": "The Furious",
     "creator": "Knobbelboy",
     "verifier": "AliceMargatr0id",
@@ -2765,7 +2737,7 @@
   },
   {
     "id": "11402965",
-    "rank": 82,
+    "rank": 81,
     "name": "Forest Temple",
     "creator": "Michigun",
     "verifier": "aldawg123",
@@ -2821,7 +2793,7 @@
   },
   {
     "id": "5310094",
-    "rank": 83,
+    "rank": 82,
     "name": "Fairydust",
     "creator": "mkComic",
     "verifier": "sSeanyboii",
@@ -2856,7 +2828,7 @@
   },
   {
     "id": "6988264",
-    "rank": 84,
+    "rank": 83,
     "name": "Astronaut 13",
     "creator": "Minesap",
     "verifier": "sSeanyboii",
@@ -2884,7 +2856,7 @@
   },
   {
     "id": "44062068",
-    "rank": 85,
+    "rank": 84,
     "name": "Future Funk",
     "creator": "JonathanGD",
     "verifier": "sSeanyboii",
@@ -2933,7 +2905,7 @@
   },
   {
     "id": "40945673",
-    "rank": 86,
+    "rank": 85,
     "name": "CraZy",
     "creator": "DavJT",
     "verifier": "sSeanyboii",
@@ -2968,7 +2940,7 @@
   },
   {
     "id": "10162215",
-    "rank": 87,
+    "rank": 86,
     "name": "Deathrun Rebirth",
     "creator": "carapa22",
     "verifier": "sSeanyboii",
@@ -2996,7 +2968,7 @@
   },
   {
     "id": "113554991",
-    "rank": 88,
+    "rank": 87,
     "name": "Glitter",
     "creator": "MonkeyInABowl",
     "verifier": "ModeraGD",
@@ -3024,7 +2996,7 @@
   },
   {
     "id": "3013070",
-    "rank": 89,
+    "rank": 88,
     "name": "Toe II v2",
     "creator": "IIINePtunEIII",
     "verifier": "Lobster999",
@@ -3052,7 +3024,7 @@
   },
   {
     "id": "67300705",
-    "rank": 90,
+    "rank": 89,
     "name": "Octagon Force",
     "creator": "JamAttack",
     "verifier": "daBlooKat121",
@@ -3087,7 +3059,7 @@
   },
   {
     "id": "4192768",
-    "rank": 91,
+    "rank": 90,
     "name": "Ditched Machine",
     "creator": "Jeyzor",
     "verifier": "saulgoodman4",
@@ -3115,7 +3087,7 @@
   },
   {
     "id": "4284013",
-    "rank": 92,
+    "rank": 91,
     "name": "Nine Circles",
     "creator": "Zobros",
     "verifier": "sadboi202",
@@ -3178,7 +3150,7 @@
   },
   {
     "id": "6939821",
-    "rank": 93,
+    "rank": 92,
     "name": "Jawbreaker",
     "creator": "ZenthicAlpha",
     "verifier": "daBlooKat121",
@@ -3187,7 +3159,7 @@
     "img": "https://img.youtube.com/vi/oQl4WFWzwZY/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/o4-PvIWPAtI",
     "listType": "demon",
-    "rawTier": 11.14,
+    "rawTier": 11.13,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -3241,7 +3213,7 @@
   },
   {
     "id": "129645867",
-    "rank": 94,
+    "rank": 93,
     "name": "sigmarica",
     "creator": "trexhun",
     "verifier": "sSeanyboii",
@@ -3269,7 +3241,7 @@
   },
   {
     "id": "76159556",
-    "rank": 95,
+    "rank": 94,
     "name": "PAY",
     "creator": "PDKGD",
     "verifier": "zenorezi",
@@ -3297,7 +3269,7 @@
   },
   {
     "id": "63075323",
-    "rank": 96,
+    "rank": 95,
     "name": "white women",
     "creator": "heatherhayes",
     "verifier": "daBlooKat121",
@@ -3325,7 +3297,7 @@
   },
   {
     "id": "38398923",
-    "rank": 97,
+    "rank": 96,
     "name": "Nowise",
     "creator": "Darwin",
     "verifier": "ModeraGD",
@@ -3353,7 +3325,7 @@
   },
   {
     "id": "92742742",
-    "rank": 98,
+    "rank": 97,
     "name": "tower descent",
     "creator": "pocke",
     "verifier": "daBlooKat121",
@@ -3381,7 +3353,7 @@
   },
   {
     "id": "2842129",
-    "rank": 99,
+    "rank": 98,
     "name": "Fire Temple",
     "creator": "Michigun",
     "verifier": "LeadEightyTwo",
@@ -3409,7 +3381,7 @@
   },
   {
     "id": "21761387",
-    "rank": 100,
+    "rank": 99,
     "name": "Bloodbath Z",
     "creator": "Zyzyx",
     "verifier": "Fortnitekid420",
@@ -3444,7 +3416,7 @@
   },
   {
     "id": "109679428",
-    "rank": 101,
+    "rank": 100,
     "name": "Artificial Powder",
     "creator": "DRisscuN8",
     "verifier": "dudsiez404",
@@ -3479,7 +3451,7 @@
   },
   {
     "id": "114532158",
-    "rank": 102,
+    "rank": 101,
     "name": "Troll Madness",
     "creator": "zyphur",
     "verifier": "sSeanyboii",
@@ -3514,7 +3486,7 @@
   },
   {
     "id": "111205474",
-    "rank": 103,
+    "rank": 102,
     "name": "Thermal Madness",
     "creator": "ManiacDan",
     "verifier": "daBlooKat121",
@@ -3542,7 +3514,7 @@
   },
   {
     "id": "25706351",
-    "rank": 104,
+    "rank": 103,
     "name": "HeLL",
     "creator": "Serponge",
     "verifier": "dibless",
@@ -3551,7 +3523,7 @@
     "img": "https://img.youtube.com/vi/71_6jUmy6Gs/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/71_6jUmy6Gs",
     "listType": "demon",
-    "rawTier": 8.06,
+    "rawTier": 8.05,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -3577,7 +3549,7 @@
   },
   {
     "id": "60887211",
-    "rank": 105,
+    "rank": 104,
     "name": "Ultra Violence",
     "creator": "Xender Game",
     "verifier": "zenorezi",
@@ -3605,7 +3577,7 @@
   },
   {
     "id": "3264805",
-    "rank": 106,
+    "rank": 105,
     "name": "Theory of SkriLLex",
     "creator": "noobas",
     "verifier": "dibless",
@@ -3633,7 +3605,7 @@
   },
   {
     "id": "78079575",
-    "rank": 107,
+    "rank": 106,
     "name": "Fratura",
     "creator": "joojmiguel",
     "verifier": "daBlooKat121",
@@ -3668,7 +3640,7 @@
   },
   {
     "id": "16667379",
-    "rank": 108,
+    "rank": 107,
     "name": "Liberation",
     "creator": "Serponge",
     "verifier": "LightBlu",
@@ -3703,7 +3675,7 @@
   },
   {
     "id": "58002670",
-    "rank": 109,
+    "rank": 108,
     "name": "Sakupen Egg",
     "creator": "Sivlol",
     "verifier": "daBlooKat121",
@@ -3752,7 +3724,7 @@
   },
   {
     "id": "18834999",
-    "rank": 110,
+    "rank": 109,
     "name": "VeritY",
     "creator": "Serponge",
     "verifier": "sSeanyboii",
@@ -3780,7 +3752,7 @@
   },
   {
     "id": "134645078",
-    "rank": 111,
+    "rank": 110,
     "name": "amethyst",
     "creator": "ZioGDVN",
     "verifier": "daBlooKat121",
@@ -3822,7 +3794,7 @@
   },
   {
     "id": "7705437",
-    "rank": 112,
+    "rank": 111,
     "name": "Fear Me",
     "creator": "CrisPy Dash",
     "verifier": "daBlooKat121",
@@ -3857,7 +3829,7 @@
   },
   {
     "id": "102824396",
-    "rank": 113,
+    "rank": 112,
     "name": "Mass Surveillance",
     "creator": "Starbom",
     "verifier": "MatMat0",
@@ -3885,7 +3857,7 @@
   },
   {
     "id": "21337579",
-    "rank": 114,
+    "rank": 113,
     "name": "Gold Temple",
     "creator": "Serponge",
     "verifier": "dibless",
@@ -3913,7 +3885,7 @@
   },
   {
     "id": "94716697",
-    "rank": 115,
+    "rank": 114,
     "name": "CELESTIA",
     "creator": "notxo",
     "verifier": "sSeanyboii",
@@ -3941,7 +3913,7 @@
   },
   {
     "id": "91402",
-    "rank": 116,
+    "rank": 115,
     "name": "FINAL DESTINATION",
     "creator": "ZurkQyulox",
     "verifier": "eelektrance",
@@ -3969,7 +3941,7 @@
   },
   {
     "id": "100417573",
-    "rank": 117,
+    "rank": 116,
     "name": "Dash v2",
     "creator": "BlueLite",
     "verifier": "MatMat0",
@@ -3997,7 +3969,7 @@
   },
   {
     "id": "118509879",
-    "rank": 118,
+    "rank": 117,
     "name": "Skeletal Shenanigans",
     "creator": "YoReid",
     "verifier": "sSeanyboii",
@@ -4025,7 +3997,7 @@
   },
   {
     "id": "139794141",
-    "rank": 119,
+    "rank": 118,
     "name": "Phobros",
     "creator": "TwisterDude161",
     "verifier": "tacoballGMD",
@@ -4053,7 +4025,7 @@
   },
   {
     "id": "61417747",
-    "rank": 120,
+    "rank": 119,
     "name": "potal",
     "creator": "Sillow",
     "verifier": "sSeanyboii",
@@ -4095,7 +4067,7 @@
   },
   {
     "id": "78724250",
-    "rank": 121,
+    "rank": 120,
     "name": "ReCoding The DeCode",
     "creator": "GamerKnight750",
     "verifier": "daBlooKat121",
@@ -4130,7 +4102,7 @@
   },
   {
     "id": "7016598",
-    "rank": 122,
+    "rank": 121,
     "name": "Speed of Light II",
     "creator": "TheRealSalad",
     "verifier": "sSeanyboii",
@@ -4158,7 +4130,7 @@
   },
   {
     "id": "10972106",
-    "rank": 123,
+    "rank": 122,
     "name": "Solar Circles",
     "creator": "D4rkGryf",
     "verifier": "daBlooKat121",
@@ -4200,7 +4172,7 @@
   },
   {
     "id": "34085027",
-    "rank": 124,
+    "rank": 123,
     "name": "B",
     "creator": "motleyorc",
     "verifier": "sSeanyboii",
@@ -4277,7 +4249,7 @@
   },
   {
     "id": "96716452",
-    "rank": 125,
+    "rank": 124,
     "name": "Living Open",
     "creator": "MaFFaKa",
     "verifier": "sSeanyboii",
@@ -4319,12 +4291,12 @@
   },
   {
     "id": "125574247",
-    "rank": 126,
+    "rank": 125,
     "name": "Boobawamba",
     "creator": "Macbookpro16",
     "verifier": "dudsiez404",
-    "diff": "Medium Demon",
-    "face": "https://gdladder.com/images/demon_logos/medium_128.webp",
+    "diff": "Easy Demon",
+    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
     "img": "https://img.youtube.com/vi/7I-loyVAlKQ/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/7I-loyVAlKQ",
     "listType": "demon",
@@ -4347,7 +4319,7 @@
   },
   {
     "id": "78964835",
-    "rank": 127,
+    "rank": 126,
     "name": "SemiCircles",
     "creator": "Abyssinia",
     "verifier": "sSeanyboii",
@@ -4375,7 +4347,7 @@
   },
   {
     "id": "72810041",
-    "rank": 128,
+    "rank": 127,
     "name": "ZXCircleS",
     "creator": "Wintter",
     "verifier": "sSeanyboii",
@@ -4384,7 +4356,7 @@
     "img": "https://img.youtube.com/vi/xS_wL4ptLb4/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/xS_wL4ptLb4",
     "listType": "demon",
-    "rawTier": 4.87,
+    "rawTier": 4.86,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -4403,7 +4375,7 @@
   },
   {
     "id": "85695827",
-    "rank": 129,
+    "rank": 128,
     "name": "Iodine",
     "creator": "Sr3k",
     "verifier": "sskazeye",
@@ -4431,7 +4403,7 @@
   },
   {
     "id": "20",
-    "rank": 130,
+    "rank": 129,
     "name": "Deadlocked",
     "creator": "RobTop",
     "verifier": "sSeanyboii",
@@ -4487,7 +4459,7 @@
   },
   {
     "id": "92270379",
-    "rank": 131,
+    "rank": 130,
     "name": "Hello Fitzgerald",
     "creator": "Vortrox",
     "verifier": "Riggonentry",
@@ -4515,7 +4487,7 @@
   },
   {
     "id": "99246761",
-    "rank": 132,
+    "rank": 131,
     "name": "it really circles",
     "creator": "EnenzoGD",
     "verifier": "sSeanyboii",
@@ -4543,7 +4515,7 @@
   },
   {
     "id": "147089901",
-    "rank": 133,
+    "rank": 132,
     "name": "Question Mark",
     "creator": "xGDFUNx",
     "verifier": "ModeraGD",
@@ -4571,7 +4543,7 @@
   },
   {
     "id": "26245696",
-    "rank": 134,
+    "rank": 133,
     "name": "Trump Circles",
     "creator": "Rlol",
     "verifier": "sSeanyboii",
@@ -4599,7 +4571,7 @@
   },
   {
     "id": "11588490",
-    "rank": 135,
+    "rank": 134,
     "name": "Ultra Paracosm",
     "creator": "iIiRulasiIi",
     "verifier": "sadboi202",
@@ -4648,7 +4620,7 @@
   },
   {
     "id": "75603568",
-    "rank": 136,
+    "rank": 135,
     "name": "Tabasco",
     "creator": "Talia",
     "verifier": "fortenrique",
@@ -4676,7 +4648,7 @@
   },
   {
     "id": "18735780",
-    "rank": 137,
+    "rank": 136,
     "name": "Dear Nostalgists",
     "creator": "TriAxis",
     "verifier": "dibless",
@@ -4685,7 +4657,7 @@
     "img": "https://img.youtube.com/vi/RKPfJMrcRHo/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/RKPfJMrcRHo",
     "listType": "demon",
-    "rawTier": 3.15,
+    "rawTier": 3.16,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -4718,7 +4690,7 @@
   },
   {
     "id": "7116121",
-    "rank": 138,
+    "rank": 137,
     "name": "Problematic",
     "creator": "Dhafin",
     "verifier": "sSeanyboii",
@@ -4753,7 +4725,7 @@
   },
   {
     "id": "17235008",
-    "rank": 139,
+    "rank": 138,
     "name": "X",
     "creator": "TriAxis",
     "verifier": "dudsiez404",
@@ -4795,7 +4767,7 @@
   },
   {
     "id": "112204024",
-    "rank": 140,
+    "rank": 139,
     "name": "Citadel",
     "creator": "Subwoofer",
     "verifier": "LeadEightyTwo",
@@ -4823,7 +4795,7 @@
   },
   {
     "id": "2997354",
-    "rank": 141,
+    "rank": 140,
     "name": "DeCode",
     "creator": "Rek3dge",
     "verifier": "dibless",
@@ -4872,7 +4844,7 @@
   },
   {
     "id": "138060545",
-    "rank": 142,
+    "rank": 141,
     "name": "RESONATE",
     "creator": "Bpi",
     "verifier": "dibless",
@@ -4907,7 +4879,7 @@
   },
   {
     "id": "19",
-    "rank": 143,
+    "rank": 142,
     "name": "Theory of Everything 2",
     "creator": "RobTop",
     "verifier": "sSeanyboii",
@@ -4970,7 +4942,7 @@
   },
   {
     "id": "94088072",
-    "rank": 144,
+    "rank": 143,
     "name": "Riptide",
     "creator": "Extrox",
     "verifier": "sSeanyboii",
@@ -4998,7 +4970,7 @@
   },
   {
     "id": "14000484",
-    "rank": 145,
+    "rank": 144,
     "name": "Retro Circles",
     "creator": "Nacho21",
     "verifier": "sSeanyboii",
@@ -5033,7 +5005,7 @@
   },
   {
     "id": "9864147",
-    "rank": 146,
+    "rank": 145,
     "name": "Space Circles",
     "creator": "SUOMI",
     "verifier": "LightBlu",
@@ -5042,7 +5014,7 @@
     "img": "https://img.youtube.com/vi/oZunVt2NOIo/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/oZunVt2NOIo",
     "listType": "demon",
-    "rawTier": 2.88,
+    "rawTier": 2.89,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
@@ -5061,7 +5033,7 @@
   },
   {
     "id": "72496590",
-    "rank": 147,
+    "rank": 146,
     "name": "egg",
     "creator": "alkali",
     "verifier": "sSeanyboii",
@@ -5089,7 +5061,7 @@
   },
   {
     "id": "72305371",
-    "rank": 148,
+    "rank": 147,
     "name": "Red Velvet Corridor",
     "creator": "100foxes",
     "verifier": "ModeraGD",
@@ -5117,7 +5089,7 @@
   },
   {
     "id": "143231051",
-    "rank": 149,
+    "rank": 148,
     "name": "Blackfire Backfire",
     "creator": "kira9999",
     "verifier": "sSeanyboii",
@@ -5145,7 +5117,7 @@
   },
   {
     "id": "14",
-    "rank": 150,
+    "rank": 149,
     "name": "Clubstep",
     "creator": "RobTop",
     "verifier": "Akoay",
@@ -5217,6 +5189,34 @@
         "video": "https://www.youtube.com/embed/IQe1Lq_g2XA",
         "campus": "Western Visayas Campus",
         "date": "2026-10-27T22:30:38.087Z"
+      }
+    ]
+  },
+  {
+    "id": "125881154",
+    "rank": 150,
+    "name": "cataclysm",
+    "creator": "mbedsun",
+    "verifier": "fortenrique",
+    "diff": "Easy Demon",
+    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
+    "img": "https://img.youtube.com/vi/MLnVBdkfFeI/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/MLnVBdkfFeI",
+    "listType": "demon",
+    "rawTier": 2.79,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-11-05T10:20:58.378Z",
+    "campus": "Western Visayas Campus",
+    "listpercent": "100",
+    "victorList": [
+      {
+        "name": "fortenrique",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/MLnVBdkfFeI",
+        "campus": "Western Visayas Campus",
+        "date": "2026-11-05T10:20:58.378Z"
       }
     ]
   },
@@ -5973,7 +5973,7 @@
     "img": "https://img.youtube.com/vi/oQQlByev38Y/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/oQQlByev38Y",
     "listType": "demon",
-    "rawTier": 1.7,
+    "rawTier": 1.71,
     "aredlPlacement": null,
     "aredlRank": null,
     "platPosition": null,
