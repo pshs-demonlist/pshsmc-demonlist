@@ -2987,7 +2987,7 @@
     "img": "https://img.youtube.com/vi/-xPpxeT3jrk/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/-xPpxeT3jrk",
     "listType": "demon",
-    "rawTier": 16.87,
+    "rawTier": 16.88,
     "platPosition": null,
     "date": "2026-06-23T20:16:29.873Z",
     "campus": "Davao Region Campus",
@@ -3009,7 +3009,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 16.87,
+    "ratedPlusSourceTier": 16.88,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -4049,7 +4049,7 @@
     "img": "https://img.youtube.com/vi/oQl4WFWzwZY/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/o4-PvIWPAtI",
     "listType": "demon",
-    "rawTier": 11.13,
+    "rawTier": 11.14,
     "platPosition": null,
     "date": "2026-06-17T01:42:23.658Z",
     "campus": "",
@@ -4099,7 +4099,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 11.13,
+    "ratedPlusSourceTier": 11.14,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -4435,7 +4435,7 @@
     "img": "https://img.youtube.com/vi/71_6jUmy6Gs/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/71_6jUmy6Gs",
     "listType": "demon",
-    "rawTier": 8.05,
+    "rawTier": 8.06,
     "platPosition": null,
     "date": "2026-06-22T21:08:35.635Z",
     "campus": "Main Campus",
@@ -4457,7 +4457,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 8.05,
+    "ratedPlusSourceTier": 8.06,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -5316,7 +5316,7 @@
     "img": "https://img.youtube.com/vi/xS_wL4ptLb4/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/xS_wL4ptLb4",
     "listType": "demon",
-    "rawTier": 4.86,
+    "rawTier": 4.87,
     "platPosition": null,
     "date": "2026-07-13T17:02:43.798Z",
     "campus": "Main Campus",
@@ -5331,7 +5331,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 4.86,
+    "ratedPlusSourceTier": 4.87,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -5635,7 +5635,7 @@
     "img": "https://img.youtube.com/vi/RKPfJMrcRHo/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/RKPfJMrcRHo",
     "listType": "demon",
-    "rawTier": 3.16,
+    "rawTier": 3.15,
     "platPosition": null,
     "date": "2026-06-21T08:03:33.090Z",
     "campus": "Main Campus",
@@ -5664,7 +5664,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 3.16,
+    "ratedPlusSourceTier": 3.15,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -5959,7 +5959,7 @@
     "img": "https://img.youtube.com/vi/oZunVt2NOIo/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/oZunVt2NOIo",
     "listType": "demon",
-    "rawTier": 2.89,
+    "rawTier": 2.88,
     "platPosition": null,
     "date": "2026-11-23T09:18:09.766Z",
     "campus": "Main Campus",
@@ -5974,7 +5974,7 @@
       }
     ],
     "ratedPlusTier": 2.79,
-    "ratedPlusSourceTier": 2.89,
+    "ratedPlusSourceTier": 2.88,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -7039,7 +7039,7 @@
     "img": "https://img.youtube.com/vi/oQQlByev38Y/maxresdefault.jpg",
     "video": "https://www.youtube.com/embed/oQQlByev38Y",
     "listType": "demon",
-    "rawTier": 1.71,
+    "rawTier": 1.7,
     "platPosition": null,
     "date": "2026-11-19T13:30:15.522Z",
     "campus": "Western Visayas Campus",
@@ -7053,8 +7053,8 @@
         "date": "2026-11-19T13:30:15.522Z"
       }
     ],
-    "ratedPlusTier": 1.71,
-    "ratedPlusSourceTier": 1.71,
+    "ratedPlusTier": 1.7,
+    "ratedPlusSourceTier": 1.7,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
