@@ -3764,37 +3764,8 @@
     "ratedPlusLength": null
   },
   {
-    "id": "26491805",
-    "rank": 102,
-    "name": "Poop Circles",
-    "creator": "Weenie",
-    "verifier": "LightBlu",
-    "diff": "Hard Challenge",
-    "face": "https://gdladder.com/images/demon_logos/hard_128.webp",
-    "img": "https://img.youtube.com/vi/rjg-NmTYAg4/mqdefault.jpg",
-    "video": "https://www.youtube.com/embed/rjg-NmTYAg4",
-    "listType": "challenge",
-    "rawTier": 11.3,
-    "platPosition": null,
-    "date": "2026-12-07T04:41:04.229Z",
-    "campus": "Main Campus",
-    "victorList": [
-      {
-        "name": "LightBlu",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/rjg-NmTYAg4",
-        "campus": "Main Campus",
-        "date": "2026-12-07T04:41:04.229Z"
-      }
-    ],
-    "ratedPlusTier": 11.3,
-    "ratedPlusSourceTier": 11.3,
-    "ratedPlusTierSource": "manually maintained Challenge rawTier",
-    "ratedPlusLength": "long"
-  },
-  {
     "id": "67300705",
-    "rank": 103,
+    "rank": 102,
     "name": "Octagon Force",
     "creator": "JamAttack",
     "verifier": "daBlooKat121",
@@ -3831,7 +3802,7 @@
   },
   {
     "id": "4192768",
-    "rank": 104,
+    "rank": 103,
     "name": "Ditched Machine",
     "creator": "Jeyzor",
     "verifier": "saulgoodman4",
@@ -3861,7 +3832,7 @@
   },
   {
     "id": "4284013",
-    "rank": 105,
+    "rank": 104,
     "name": "Nine Circles",
     "creator": "Zobros",
     "verifier": "sadboi202",
@@ -3926,7 +3897,7 @@
   },
   {
     "id": "6939821",
-    "rank": 106,
+    "rank": 105,
     "name": "Jawbreaker",
     "creator": "ZenthicAlpha",
     "verifier": "daBlooKat121",
@@ -3991,7 +3962,7 @@
   },
   {
     "id": "129645867",
-    "rank": 107,
+    "rank": 106,
     "name": "sigmarica",
     "creator": "trexhun",
     "verifier": "sSeanyboii",
@@ -4021,7 +3992,7 @@
   },
   {
     "id": "76159556",
-    "rank": 108,
+    "rank": 107,
     "name": "PAY",
     "creator": "PDKGD",
     "verifier": "zenorezi",
@@ -4051,7 +4022,7 @@
   },
   {
     "id": "63075323",
-    "rank": 109,
+    "rank": 108,
     "name": "white women",
     "creator": "heatherhayes",
     "verifier": "daBlooKat121",
@@ -4081,7 +4052,7 @@
   },
   {
     "id": "38398923",
-    "rank": 110,
+    "rank": 109,
     "name": "Nowise",
     "creator": "Darwin",
     "verifier": "ModeraGD",
@@ -4111,7 +4082,7 @@
   },
   {
     "id": "92742742",
-    "rank": 111,
+    "rank": 110,
     "name": "tower descent",
     "creator": "pocke",
     "verifier": "daBlooKat121",
@@ -4141,7 +4112,7 @@
   },
   {
     "id": "2842129",
-    "rank": 112,
+    "rank": 111,
     "name": "Fire Temple",
     "creator": "Michigun",
     "verifier": "LeadEightyTwo",
@@ -4171,7 +4142,7 @@
   },
   {
     "id": "144238026",
-    "rank": 113,
+    "rank": 112,
     "name": "Shitty Cycles X",
     "creator": "GILD56",
     "verifier": "sSeanyboii",
@@ -4201,7 +4172,7 @@
   },
   {
     "id": "21761387",
-    "rank": 114,
+    "rank": 113,
     "name": "Bloodbath Z",
     "creator": "Zyzyx",
     "verifier": "Fortnitekid420",
@@ -4238,7 +4209,7 @@
   },
   {
     "id": "109679428",
-    "rank": 115,
+    "rank": 114,
     "name": "Artificial Powder",
     "creator": "DRisscuN8",
     "verifier": "dudsiez404",
@@ -4272,6 +4243,35 @@
     "ratedPlusSourceTier": 8.77,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
+  },
+  {
+    "id": "26491805",
+    "rank": 115,
+    "name": "Poop Circles",
+    "creator": "Weenie",
+    "verifier": "LightBlu",
+    "diff": "Medium Challenge",
+    "face": "https://gdladder.com/images/demon_logos/medium_128.webp",
+    "img": "https://img.youtube.com/vi/rjg-NmTYAg4/mqdefault.jpg",
+    "video": "https://www.youtube.com/embed/rjg-NmTYAg4",
+    "listType": "challenge",
+    "rawTier": 8.7,
+    "platPosition": null,
+    "date": "2026-12-07T04:41:04.229Z",
+    "campus": "Main Campus",
+    "victorList": [
+      {
+        "name": "LightBlu",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/rjg-NmTYAg4",
+        "campus": "Main Campus",
+        "date": "2026-12-07T04:41:04.229Z"
+      }
+    ],
+    "ratedPlusTier": 8.7,
+    "ratedPlusSourceTier": 8.7,
+    "ratedPlusTierSource": "manually maintained Challenge rawTier",
+    "ratedPlusLength": "long"
   },
   {
     "id": "114532158",
