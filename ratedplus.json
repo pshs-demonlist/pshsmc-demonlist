@@ -219,7 +219,7 @@
       }
     ],
     "ratedPlusTier": 32,
-    "ratedPlusSourceTier": 32.75,
+    "ratedPlusSourceTier": 32.76,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -449,7 +449,7 @@
       }
     ],
     "ratedPlusTier": 26.9,
-    "ratedPlusSourceTier": 27.05,
+    "ratedPlusSourceTier": 27.04,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -878,7 +878,7 @@
       }
     ],
     "ratedPlusTier": 23.06,
-    "ratedPlusSourceTier": 23.64,
+    "ratedPlusSourceTier": 23.63,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -2326,8 +2326,8 @@
         "date": "2026-06-23T19:25:27.519Z"
       }
     ],
-    "ratedPlusTier": 17.96,
-    "ratedPlusSourceTier": 17.96,
+    "ratedPlusTier": 17.97,
+    "ratedPlusSourceTier": 17.97,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -3085,8 +3085,8 @@
         "date": "2026-09-24T21:09:59.572Z"
       }
     ],
-    "ratedPlusTier": 15.2,
-    "ratedPlusSourceTier": 15.2,
+    "ratedPlusTier": 15.19,
+    "ratedPlusSourceTier": 15.19,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -3122,8 +3122,8 @@
         "date": "2026-11-16T07:57:56.053Z"
       }
     ],
-    "ratedPlusTier": 15.13,
-    "ratedPlusSourceTier": 15.13,
+    "ratedPlusTier": 15.12,
+    "ratedPlusSourceTier": 15.12,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -3212,8 +3212,8 @@
         "date": "2026-07-04T12:06:26.171Z"
       }
     ],
-    "ratedPlusTier": 14.81,
-    "ratedPlusSourceTier": 14.81,
+    "ratedPlusTier": 14.82,
+    "ratedPlusSourceTier": 14.82,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -3941,8 +3941,8 @@
         "date": "2026-11-02T21:14:32.845Z"
       }
     ],
-    "ratedPlusTier": 11.14,
-    "ratedPlusSourceTier": 11.14,
+    "ratedPlusTier": 11.13,
+    "ratedPlusSourceTier": 11.13,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -4329,8 +4329,8 @@
         "date": "2026-12-03T15:07:14.803Z"
       }
     ],
-    "ratedPlusTier": 8.06,
-    "ratedPlusSourceTier": 8.06,
+    "ratedPlusTier": 8.05,
+    "ratedPlusSourceTier": 8.05,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -4668,8 +4668,45 @@
     "ratedPlusLength": null
   },
   {
-    "id": "134645078",
+    "id": "7705437",
     "rank": 127,
+    "name": "Fear Me",
+    "creator": "CrisPy Dash",
+    "verifier": "daBlooKat121",
+    "diff": "Medium Demon",
+    "face": "https://gdladder.com/images/demon_logos/medium_128.webp",
+    "img": "https://img.youtube.com/vi/njidj6eyggE/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/njidj6eyggE",
+    "listType": "demon",
+    "rawTier": 6.93,
+    "platPosition": null,
+    "date": "2026-10-31T12:52:32.690Z",
+    "campus": "Main Campus",
+    "listpercent": "100",
+    "victorList": [
+      {
+        "name": "daBlooKat121",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/njidj6eyggE",
+        "campus": "Main Campus",
+        "date": "2026-10-31T12:52:32.690Z"
+      },
+      {
+        "name": "sSeanyboii",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/YZZNHhxCVfs",
+        "campus": "Main Campus",
+        "date": "2026-12-03T16:03:24.274Z"
+      }
+    ],
+    "ratedPlusTier": 6.94,
+    "ratedPlusSourceTier": 6.94,
+    "ratedPlusTierSource": "GDDL Precise Tier",
+    "ratedPlusLength": null
+  },
+  {
+    "id": "134645078",
+    "rank": 128,
     "name": "amethyst",
     "creator": "ZioGDVN",
     "verifier": "daBlooKat121",
@@ -4704,43 +4741,6 @@
         "video": "https://www.youtube.com/embed/xiyERwhBR4M",
         "campus": "Main Campus",
         "date": "2026-10-30T14:28:18.166Z"
-      }
-    ],
-    "ratedPlusTier": 6.93,
-    "ratedPlusSourceTier": 6.93,
-    "ratedPlusTierSource": "GDDL Precise Tier",
-    "ratedPlusLength": null
-  },
-  {
-    "id": "7705437",
-    "rank": 128,
-    "name": "Fear Me",
-    "creator": "CrisPy Dash",
-    "verifier": "daBlooKat121",
-    "diff": "Medium Demon",
-    "face": "https://gdladder.com/images/demon_logos/medium_128.webp",
-    "img": "https://img.youtube.com/vi/njidj6eyggE/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/njidj6eyggE",
-    "listType": "demon",
-    "rawTier": 6.93,
-    "platPosition": null,
-    "date": "2026-10-31T12:52:32.690Z",
-    "campus": "Main Campus",
-    "listpercent": "100",
-    "victorList": [
-      {
-        "name": "daBlooKat121",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/njidj6eyggE",
-        "campus": "Main Campus",
-        "date": "2026-10-31T12:52:32.690Z"
-      },
-      {
-        "name": "sSeanyboii",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/YZZNHhxCVfs",
-        "campus": "Main Campus",
-        "date": "2026-12-03T16:03:24.274Z"
       }
     ],
     "ratedPlusTier": 6.93,
@@ -4833,8 +4833,8 @@
         "date": "2026-06-17T01:42:23.658Z"
       }
     ],
-    "ratedPlusTier": 6.83,
-    "ratedPlusSourceTier": 6.83,
+    "ratedPlusTier": 6.87,
+    "ratedPlusSourceTier": 6.87,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -4893,8 +4893,8 @@
         "date": "2026-07-14T16:30:20.767Z"
       }
     ],
-    "ratedPlusTier": 6.77,
-    "ratedPlusSourceTier": 6.77,
+    "ratedPlusTier": 6.78,
+    "ratedPlusSourceTier": 6.78,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -4953,8 +4953,8 @@
         "date": "2026-11-05T16:35:09.586Z"
       }
     ],
-    "ratedPlusTier": 6.31,
-    "ratedPlusSourceTier": 6.31,
+    "ratedPlusTier": 6.32,
+    "ratedPlusSourceTier": 6.32,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -5459,8 +5459,38 @@
     "ratedPlusLength": null
   },
   {
-    "id": "2997354",
+    "id": "92270379",
     "rank": 148,
+    "name": "Hello Fitzgerald",
+    "creator": "Vortrox",
+    "verifier": "Riggonentry",
+    "diff": "Easy Demon",
+    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
+    "img": "https://img.youtube.com/vi/2P4kiEhcjKs/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
+    "listType": "demon",
+    "rawTier": 4.1,
+    "platPosition": null,
+    "date": "2026-10-31T14:22:31.187Z",
+    "campus": "Western Visayas Campus",
+    "listpercent": "100",
+    "victorList": [
+      {
+        "name": "Riggonentry",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
+        "campus": "Western Visayas Campus",
+        "date": "2026-10-31T14:22:31.187Z"
+      }
+    ],
+    "ratedPlusTier": 4.11,
+    "ratedPlusSourceTier": 4.11,
+    "ratedPlusTierSource": "GDDL Precise Tier",
+    "ratedPlusLength": null
+  },
+  {
+    "id": "2997354",
+    "rank": 149,
     "name": "DeCode",
     "creator": "Rek3dge",
     "verifier": "dibless",
@@ -5506,36 +5536,6 @@
     ],
     "ratedPlusTier": 4.11,
     "ratedPlusSourceTier": 4.11,
-    "ratedPlusTierSource": "GDDL Precise Tier",
-    "ratedPlusLength": null
-  },
-  {
-    "id": "92270379",
-    "rank": 149,
-    "name": "Hello Fitzgerald",
-    "creator": "Vortrox",
-    "verifier": "Riggonentry",
-    "diff": "Easy Demon",
-    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
-    "img": "https://img.youtube.com/vi/2P4kiEhcjKs/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
-    "listType": "demon",
-    "rawTier": 4.1,
-    "platPosition": null,
-    "date": "2026-10-31T14:22:31.187Z",
-    "campus": "Western Visayas Campus",
-    "listpercent": "100",
-    "victorList": [
-      {
-        "name": "Riggonentry",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
-        "campus": "Western Visayas Campus",
-        "date": "2026-10-31T14:22:31.187Z"
-      }
-    ],
-    "ratedPlusTier": 4.1,
-    "ratedPlusSourceTier": 4.1,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -6008,8 +6008,8 @@
         "date": "2026-11-23T09:18:09.766Z"
       }
     ],
-    "ratedPlusTier": 2.88,
-    "ratedPlusSourceTier": 2.88,
+    "ratedPlusTier": 2.89,
+    "ratedPlusSourceTier": 2.89,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -6147,8 +6147,8 @@
         "date": "2026-10-27T22:30:38.087Z"
       }
     ],
-    "ratedPlusTier": 2.83,
-    "ratedPlusSourceTier": 2.83,
+    "ratedPlusTier": 2.84,
+    "ratedPlusSourceTier": 2.84,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -6274,8 +6274,8 @@
         "date": "2026-06-21T08:15:18.483Z"
       }
     ],
-    "ratedPlusTier": 2.65,
-    "ratedPlusSourceTier": 2.65,
+    "ratedPlusTier": 2.64,
+    "ratedPlusSourceTier": 2.64,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
