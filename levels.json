@@ -8089,35 +8089,8 @@
     ]
   },
   {
-    "id": "26491805",
-    "rank": 42,
-    "name": "Poop Circles",
-    "creator": "Weenie",
-    "verifier": "LightBlu",
-    "diff": "Hard Challenge",
-    "face": "https://gdladder.com/images/demon_logos/hard_128.webp",
-    "img": "https://img.youtube.com/vi/rjg-NmTYAg4/mqdefault.jpg",
-    "video": "https://www.youtube.com/embed/rjg-NmTYAg4",
-    "listType": "challenge",
-    "rawTier": 11.3,
-    "aredlPlacement": null,
-    "aredlRank": null,
-    "platPosition": null,
-    "date": "2026-12-07T04:41:04.229Z",
-    "campus": "Main Campus",
-    "victorList": [
-      {
-        "name": "LightBlu",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/rjg-NmTYAg4",
-        "campus": "Main Campus",
-        "date": "2026-12-07T04:41:04.229Z"
-      }
-    ]
-  },
-  {
     "id": "133024591",
-    "rank": 43,
+    "rank": 42,
     "name": "wave challenge 2",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -8158,7 +8131,7 @@
   },
   {
     "id": "141277411",
-    "rank": 44,
+    "rank": 43,
     "name": "Abbasiya",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -8199,7 +8172,7 @@
   },
   {
     "id": "129931602",
-    "rank": 45,
+    "rank": 44,
     "name": "Weathrr grrl",
     "creator": "ModeraGD",
     "verifier": "ModeraGD",
@@ -8240,7 +8213,7 @@
   },
   {
     "id": "144238026",
-    "rank": 46,
+    "rank": 45,
     "name": "Shitty Cycles X",
     "creator": "GILD56",
     "verifier": "sSeanyboii",
@@ -8268,7 +8241,7 @@
   },
   {
     "id": "140948744",
-    "rank": 47,
+    "rank": 46,
     "name": "Maadi",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -8304,6 +8277,33 @@
         "video": "https://www.youtube.com/embed/xM2Zxoe198Y",
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-07-12T22:08:48.704Z"
+      }
+    ]
+  },
+  {
+    "id": "26491805",
+    "rank": 47,
+    "name": "Poop Circles",
+    "creator": "Weenie",
+    "verifier": "LightBlu",
+    "diff": "Medium Challenge",
+    "face": "https://gdladder.com/images/demon_logos/medium_128.webp",
+    "img": "https://img.youtube.com/vi/rjg-NmTYAg4/mqdefault.jpg",
+    "video": "https://www.youtube.com/embed/rjg-NmTYAg4",
+    "listType": "challenge",
+    "rawTier": 8.7,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-12-07T04:41:04.229Z",
+    "campus": "Main Campus",
+    "victorList": [
+      {
+        "name": "LightBlu",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/rjg-NmTYAg4",
+        "campus": "Main Campus",
+        "date": "2026-12-07T04:41:04.229Z"
       }
     ]
   },
