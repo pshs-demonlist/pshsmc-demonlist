@@ -2599,8 +2599,8 @@
         "date": "2026-07-07T12:45:21.187Z"
       }
     ],
-    "ratedPlusTier": 16.88,
-    "ratedPlusSourceTier": 16.88,
+    "ratedPlusTier": 16.87,
+    "ratedPlusSourceTier": 16.87,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -3136,8 +3136,8 @@
         "date": "2026-11-16T07:57:56.053Z"
       }
     ],
-    "ratedPlusTier": 15.12,
-    "ratedPlusSourceTier": 15.12,
+    "ratedPlusTier": 15.13,
+    "ratedPlusSourceTier": 15.13,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -3196,8 +3196,8 @@
         "date": "2026-11-05T14:32:18.877Z"
       }
     ],
-    "ratedPlusTier": 14.86,
-    "ratedPlusSourceTier": 14.86,
+    "ratedPlusTier": 14.87,
+    "ratedPlusSourceTier": 14.87,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -4305,8 +4305,8 @@
         "date": "2026-07-04T11:54:31.241Z"
       }
     ],
-    "ratedPlusTier": 8.49,
-    "ratedPlusSourceTier": 8.49,
+    "ratedPlusTier": 8.48,
+    "ratedPlusSourceTier": 8.48,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -5502,38 +5502,8 @@
     "ratedPlusLength": null
   },
   {
-    "id": "92270379",
-    "rank": 149,
-    "name": "Hello Fitzgerald",
-    "creator": "Vortrox",
-    "verifier": "Riggonentry",
-    "diff": "Easy Demon",
-    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
-    "img": "https://img.youtube.com/vi/2P4kiEhcjKs/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
-    "listType": "demon",
-    "rawTier": 4.1,
-    "platPosition": null,
-    "date": "2026-10-31T14:22:31.187Z",
-    "campus": "Western Visayas Campus",
-    "listpercent": "100",
-    "victorList": [
-      {
-        "name": "Riggonentry",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
-        "campus": "Western Visayas Campus",
-        "date": "2026-10-31T14:22:31.187Z"
-      }
-    ],
-    "ratedPlusTier": 4.11,
-    "ratedPlusSourceTier": 4.11,
-    "ratedPlusTierSource": "GDDL Precise Tier",
-    "ratedPlusLength": null
-  },
-  {
     "id": "2997354",
-    "rank": 150,
+    "rank": 149,
     "name": "DeCode",
     "creator": "Rek3dge",
     "verifier": "dibless",
@@ -5579,6 +5549,36 @@
     ],
     "ratedPlusTier": 4.11,
     "ratedPlusSourceTier": 4.11,
+    "ratedPlusTierSource": "GDDL Precise Tier",
+    "ratedPlusLength": null
+  },
+  {
+    "id": "92270379",
+    "rank": 150,
+    "name": "Hello Fitzgerald",
+    "creator": "Vortrox",
+    "verifier": "Riggonentry",
+    "diff": "Easy Demon",
+    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
+    "img": "https://img.youtube.com/vi/2P4kiEhcjKs/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
+    "listType": "demon",
+    "rawTier": 4.1,
+    "platPosition": null,
+    "date": "2026-10-31T14:22:31.187Z",
+    "campus": "Western Visayas Campus",
+    "listpercent": "100",
+    "victorList": [
+      {
+        "name": "Riggonentry",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/2P4kiEhcjKs",
+        "campus": "Western Visayas Campus",
+        "date": "2026-10-31T14:22:31.187Z"
+      }
+    ],
+    "ratedPlusTier": 4.1,
+    "ratedPlusSourceTier": 4.1,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -7396,8 +7396,38 @@
     "ratedPlusLength": null
   },
   {
-    "id": "56302791",
+    "id": "93530247",
     "rank": 200,
+    "name": "Weird world",
+    "creator": "Tinraz",
+    "verifier": "sSeanyboii",
+    "diff": "Easy Demon",
+    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
+    "img": "https://img.youtube.com/vi/zdcR9ZafefM/mqdefault.jpg",
+    "video": "https://www.youtube.com/embed/zdcR9ZafefM",
+    "listType": "demon",
+    "rawTier": 1.16,
+    "platPosition": null,
+    "date": "2026-07-08T14:35:37.989Z",
+    "campus": "Main Campus",
+    "listpercent": "100",
+    "victorList": [
+      {
+        "name": "sSeanyboii",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/zdcR9ZafefM",
+        "campus": "Main Campus",
+        "date": "2026-07-08T14:35:37.989Z"
+      }
+    ],
+    "ratedPlusTier": 1.17,
+    "ratedPlusSourceTier": 1.17,
+    "ratedPlusTierSource": "GDDL Precise Tier",
+    "ratedPlusLength": null
+  },
+  {
+    "id": "56302791",
+    "rank": 201,
     "name": "Rise",
     "creator": "Wintter",
     "verifier": "sSeanyboii",
@@ -7427,7 +7457,7 @@
   },
   {
     "id": "56210242",
-    "rank": 201,
+    "rank": 202,
     "name": "Shiver",
     "creator": "SpKale",
     "verifier": "eelektrance",
@@ -7476,36 +7506,6 @@
         "video": "https://www.youtube.com/embed/gWOiE2HEkT0",
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-07-05T17:41:56.523Z"
-      }
-    ],
-    "ratedPlusTier": 1.16,
-    "ratedPlusSourceTier": 1.16,
-    "ratedPlusTierSource": "GDDL Precise Tier",
-    "ratedPlusLength": null
-  },
-  {
-    "id": "93530247",
-    "rank": 202,
-    "name": "Weird world",
-    "creator": "Tinraz",
-    "verifier": "sSeanyboii",
-    "diff": "Easy Demon",
-    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
-    "img": "https://img.youtube.com/vi/zdcR9ZafefM/mqdefault.jpg",
-    "video": "https://www.youtube.com/embed/zdcR9ZafefM",
-    "listType": "demon",
-    "rawTier": 1.16,
-    "platPosition": null,
-    "date": "2026-07-08T14:35:37.989Z",
-    "campus": "Main Campus",
-    "listpercent": "100",
-    "victorList": [
-      {
-        "name": "sSeanyboii",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/zdcR9ZafefM",
-        "campus": "Main Campus",
-        "date": "2026-07-08T14:35:37.989Z"
       }
     ],
     "ratedPlusTier": 1.16,
