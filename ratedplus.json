@@ -58,8 +58,8 @@
         "date": "2026-07-04T12:37:38.666Z"
       }
     ],
-    "ratedPlusTier": 34.65,
-    "ratedPlusSourceTier": 34.65,
+    "ratedPlusTier": 34.68,
+    "ratedPlusSourceTier": 34.68,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -249,8 +249,8 @@
         "date": "2026-12-06T07:16:32.725Z"
       }
     ],
-    "ratedPlusTier": 31.73,
-    "ratedPlusSourceTier": 31.73,
+    "ratedPlusTier": 31.68,
+    "ratedPlusSourceTier": 31.68,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -281,8 +281,8 @@
         "date": "2026-06-27T22:25:55.036Z"
       }
     ],
-    "ratedPlusTier": 31.73,
-    "ratedPlusSourceTier": 31.8,
+    "ratedPlusTier": 31.68,
+    "ratedPlusSourceTier": 31.81,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -449,7 +449,7 @@
       }
     ],
     "ratedPlusTier": 26.9,
-    "ratedPlusSourceTier": 27.04,
+    "ratedPlusSourceTier": 27.03,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -551,8 +551,8 @@
         "date": "2026-08-21T22:10:24.920Z"
       }
     ],
-    "ratedPlusTier": 25.1,
-    "ratedPlusSourceTier": 25.1,
+    "ratedPlusTier": 25.09,
+    "ratedPlusSourceTier": 25.09,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -782,7 +782,7 @@
       }
     ],
     "ratedPlusTier": 23.95,
-    "ratedPlusSourceTier": 23.97,
+    "ratedPlusSourceTier": 23.98,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -1074,8 +1074,8 @@
         "date": "2026-11-24T13:23:58.388Z"
       }
     ],
-    "ratedPlusTier": 21.76,
-    "ratedPlusSourceTier": 21.76,
+    "ratedPlusTier": 21.77,
+    "ratedPlusSourceTier": 21.77,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -1106,7 +1106,7 @@
         "date": "2026-07-06T21:02:03.582Z"
       }
     ],
-    "ratedPlusTier": 21.76,
+    "ratedPlusTier": 21.77,
     "ratedPlusSourceTier": 21.78,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
@@ -1631,7 +1631,7 @@
       }
     ],
     "ratedPlusTier": 20.73,
-    "ratedPlusSourceTier": 20.82,
+    "ratedPlusSourceTier": 20.81,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -3462,8 +3462,8 @@
         "date": "2026-08-28T21:30:09.157Z"
       }
     ],
-    "ratedPlusTier": 13.04,
-    "ratedPlusSourceTier": 13.04,
+    "ratedPlusTier": 13.03,
+    "ratedPlusSourceTier": 13.03,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -3985,8 +3985,8 @@
         "date": "2026-08-29T22:20:29.464Z"
       }
     ],
-    "ratedPlusTier": 11.08,
-    "ratedPlusSourceTier": 11.08,
+    "ratedPlusTier": 11.02,
+    "ratedPlusSourceTier": 11.02,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -4202,8 +4202,8 @@
         "date": "2026-10-30T14:28:26.752Z"
       }
     ],
-    "ratedPlusTier": 8.88,
-    "ratedPlusSourceTier": 8.88,
+    "ratedPlusTier": 8.87,
+    "ratedPlusSourceTier": 8.87,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -4335,8 +4335,8 @@
         "date": "2026-06-17T01:42:23.658Z"
       }
     ],
-    "ratedPlusTier": 8.24,
-    "ratedPlusSourceTier": 8.24,
+    "ratedPlusTier": 8.25,
+    "ratedPlusSourceTier": 8.25,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -4711,45 +4711,8 @@
     "ratedPlusLength": null
   },
   {
-    "id": "7705437",
-    "rank": 128,
-    "name": "Fear Me",
-    "creator": "CrisPy Dash",
-    "verifier": "daBlooKat121",
-    "diff": "Medium Demon",
-    "face": "https://gdladder.com/images/demon_logos/medium_128.webp",
-    "img": "https://img.youtube.com/vi/njidj6eyggE/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/njidj6eyggE",
-    "listType": "demon",
-    "rawTier": 6.93,
-    "platPosition": null,
-    "date": "2026-10-31T12:52:32.690Z",
-    "campus": "Main Campus",
-    "listpercent": "100",
-    "victorList": [
-      {
-        "name": "daBlooKat121",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/njidj6eyggE",
-        "campus": "Main Campus",
-        "date": "2026-10-31T12:52:32.690Z"
-      },
-      {
-        "name": "sSeanyboii",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/YZZNHhxCVfs",
-        "campus": "Main Campus",
-        "date": "2026-12-03T16:03:24.274Z"
-      }
-    ],
-    "ratedPlusTier": 6.94,
-    "ratedPlusSourceTier": 6.94,
-    "ratedPlusTierSource": "GDDL Precise Tier",
-    "ratedPlusLength": null
-  },
-  {
     "id": "134645078",
-    "rank": 129,
+    "rank": 128,
     "name": "amethyst",
     "creator": "ZioGDVN",
     "verifier": "daBlooKat121",
@@ -4786,8 +4749,45 @@
         "date": "2026-10-30T14:28:18.166Z"
       }
     ],
-    "ratedPlusTier": 6.93,
-    "ratedPlusSourceTier": 6.93,
+    "ratedPlusTier": 6.94,
+    "ratedPlusSourceTier": 6.94,
+    "ratedPlusTierSource": "GDDL Precise Tier",
+    "ratedPlusLength": null
+  },
+  {
+    "id": "7705437",
+    "rank": 129,
+    "name": "Fear Me",
+    "creator": "CrisPy Dash",
+    "verifier": "daBlooKat121",
+    "diff": "Medium Demon",
+    "face": "https://gdladder.com/images/demon_logos/medium_128.webp",
+    "img": "https://img.youtube.com/vi/njidj6eyggE/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/njidj6eyggE",
+    "listType": "demon",
+    "rawTier": 6.93,
+    "platPosition": null,
+    "date": "2026-10-31T12:52:32.690Z",
+    "campus": "Main Campus",
+    "listpercent": "100",
+    "victorList": [
+      {
+        "name": "daBlooKat121",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/njidj6eyggE",
+        "campus": "Main Campus",
+        "date": "2026-10-31T12:52:32.690Z"
+      },
+      {
+        "name": "sSeanyboii",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/YZZNHhxCVfs",
+        "campus": "Main Campus",
+        "date": "2026-12-03T16:03:24.274Z"
+      }
+    ],
+    "ratedPlusTier": 6.94,
+    "ratedPlusSourceTier": 6.94,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -5378,8 +5378,8 @@
         "date": "2026-06-17T01:42:23.658Z"
       }
     ],
-    "ratedPlusTier": 4.92,
-    "ratedPlusSourceTier": 4.92,
+    "ratedPlusTier": 4.93,
+    "ratedPlusSourceTier": 4.93,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -5637,8 +5637,8 @@
         "date": "2026-09-10T22:34:36.087Z"
       }
     ],
-    "ratedPlusTier": 3.88,
-    "ratedPlusSourceTier": 3.88,
+    "ratedPlusTier": 3.87,
+    "ratedPlusSourceTier": 3.87,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -6404,38 +6404,8 @@
     "ratedPlusLength": null
   },
   {
-    "id": "86650731",
-    "rank": 173,
-    "name": "Broken Roulette",
-    "creator": "NoFlix",
-    "verifier": "sSeanyboii",
-    "diff": "Easy Demon",
-    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
-    "img": "https://img.youtube.com/vi/zdcR9ZafefM/mqdefault.jpg",
-    "video": "https://www.youtube.com/embed/zdcR9ZafefM",
-    "listType": "demon",
-    "rawTier": 2.32,
-    "platPosition": null,
-    "date": "2026-07-08T14:33:00.541Z",
-    "campus": "Main Campus",
-    "listpercent": "100",
-    "victorList": [
-      {
-        "name": "sSeanyboii",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/zdcR9ZafefM",
-        "campus": "Main Campus",
-        "date": "2026-07-08T14:33:00.541Z"
-      }
-    ],
-    "ratedPlusTier": 2.32,
-    "ratedPlusSourceTier": 2.32,
-    "ratedPlusTierSource": "GDDL Precise Tier",
-    "ratedPlusLength": null
-  },
-  {
     "id": "146387767",
-    "rank": 174,
+    "rank": 173,
     "name": "Faerie",
     "creator": "nikver19",
     "verifier": "ModeraGD",
@@ -6463,6 +6433,36 @@
         "video": "https://www.youtube.com/embed/kzWnq9pvrZo",
         "campus": "Main Campus",
         "date": "2026-11-06T11:31:09.710Z"
+      }
+    ],
+    "ratedPlusTier": 2.33,
+    "ratedPlusSourceTier": 2.33,
+    "ratedPlusTierSource": "GDDL Precise Tier",
+    "ratedPlusLength": null
+  },
+  {
+    "id": "86650731",
+    "rank": 174,
+    "name": "Broken Roulette",
+    "creator": "NoFlix",
+    "verifier": "sSeanyboii",
+    "diff": "Easy Demon",
+    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
+    "img": "https://img.youtube.com/vi/zdcR9ZafefM/mqdefault.jpg",
+    "video": "https://www.youtube.com/embed/zdcR9ZafefM",
+    "listType": "demon",
+    "rawTier": 2.32,
+    "platPosition": null,
+    "date": "2026-07-08T14:33:00.541Z",
+    "campus": "Main Campus",
+    "listpercent": "100",
+    "victorList": [
+      {
+        "name": "sSeanyboii",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/zdcR9ZafefM",
+        "campus": "Main Campus",
+        "date": "2026-07-08T14:33:00.541Z"
       }
     ],
     "ratedPlusTier": 2.32,
