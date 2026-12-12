@@ -122,8 +122,8 @@
         "date": "2026-06-17T01:42:23.658Z"
       }
     ],
-    "ratedPlusTier": 32.96,
-    "ratedPlusSourceTier": 32.96,
+    "ratedPlusTier": 32.95,
+    "ratedPlusSourceTier": 32.95,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -154,8 +154,8 @@
         "date": "2026-07-04T12:38:35.050Z"
       }
     ],
-    "ratedPlusTier": 32.96,
-    "ratedPlusSourceTier": 32.98,
+    "ratedPlusTier": 32.95,
+    "ratedPlusSourceTier": 33.02,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -219,7 +219,7 @@
       }
     ],
     "ratedPlusTier": 32,
-    "ratedPlusSourceTier": 32.76,
+    "ratedPlusSourceTier": 32.78,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -320,8 +320,8 @@
         "date": "2026-08-22T02:12:42.249Z"
       }
     ],
-    "ratedPlusTier": 29.83,
-    "ratedPlusSourceTier": 29.83,
+    "ratedPlusTier": 29.84,
+    "ratedPlusSourceTier": 29.84,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -352,8 +352,8 @@
         "date": "2026-06-17T01:42:23.658Z"
       }
     ],
-    "ratedPlusTier": 29.5,
-    "ratedPlusSourceTier": 29.5,
+    "ratedPlusTier": 29.52,
+    "ratedPlusSourceTier": 29.52,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -481,7 +481,7 @@
       }
     ],
     "ratedPlusTier": 26.9,
-    "ratedPlusSourceTier": 27.17,
+    "ratedPlusSourceTier": 27.18,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -622,8 +622,8 @@
         "date": "2026-09-29T23:20:15.779Z"
       }
     ],
-    "ratedPlusTier": 24.87,
-    "ratedPlusSourceTier": 24.87,
+    "ratedPlusTier": 24.86,
+    "ratedPlusSourceTier": 24.86,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -694,7 +694,7 @@
       }
     ],
     "ratedPlusTier": 23.95,
-    "ratedPlusSourceTier": 24.03,
+    "ratedPlusSourceTier": 24.02,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -1043,7 +1043,7 @@
       }
     ],
     "ratedPlusTier": 22.02,
-    "ratedPlusSourceTier": 22.15,
+    "ratedPlusSourceTier": 22.16,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -1145,8 +1145,8 @@
         "date": "2026-11-12T12:23:47.712Z"
       }
     ],
-    "ratedPlusTier": 21.19,
-    "ratedPlusSourceTier": 21.19,
+    "ratedPlusTier": 21.2,
+    "ratedPlusSourceTier": 21.2,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -1184,7 +1184,7 @@
         "date": "2026-11-16T05:22:35.534Z"
       }
     ],
-    "ratedPlusTier": 21.19,
+    "ratedPlusTier": 21.2,
     "ratedPlusSourceTier": 21.69,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
@@ -1216,9 +1216,9 @@
         "date": "2026-07-05T13:29:24.460Z"
       }
     ],
-    "ratedPlusTier": 21.19,
+    "ratedPlusTier": 21.2,
     "ratedPlusSourceTier": 21.2,
-    "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
+    "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
   {
@@ -1263,8 +1263,8 @@
       }
     ],
     "ratedPlusTier": 21.19,
-    "ratedPlusSourceTier": 21.2,
-    "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
+    "ratedPlusSourceTier": 21.19,
+    "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
   {
@@ -1600,7 +1600,7 @@
       }
     ],
     "ratedPlusTier": 20.73,
-    "ratedPlusSourceTier": 20.86,
+    "ratedPlusSourceTier": 20.89,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -2029,7 +2029,7 @@
       }
     ],
     "ratedPlusTier": 20.1,
-    "ratedPlusSourceTier": 20.13,
+    "ratedPlusSourceTier": 20.14,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -2636,8 +2636,8 @@
         "date": "2026-07-06T19:47:54.372Z"
       }
     ],
-    "ratedPlusTier": 16.7,
-    "ratedPlusSourceTier": 16.7,
+    "ratedPlusTier": 16.71,
+    "ratedPlusSourceTier": 16.71,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -2708,8 +2708,8 @@
         "date": "2026-09-04T12:37:02.084Z"
       }
     ],
-    "ratedPlusTier": 16.6,
-    "ratedPlusSourceTier": 16.6,
+    "ratedPlusTier": 16.59,
+    "ratedPlusSourceTier": 16.59,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -3099,8 +3099,8 @@
         "date": "2026-09-24T21:09:59.572Z"
       }
     ],
-    "ratedPlusTier": 15.2,
-    "ratedPlusSourceTier": 15.2,
+    "ratedPlusTier": 15.19,
+    "ratedPlusSourceTier": 15.19,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -6777,8 +6777,8 @@
         "date": "2026-06-21T08:11:06.889Z"
       }
     ],
-    "ratedPlusTier": 2.02,
-    "ratedPlusSourceTier": 2.02,
+    "ratedPlusTier": 2.03,
+    "ratedPlusSourceTier": 2.03,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
