@@ -7216,42 +7216,8 @@
     ]
   },
   {
-    "id": "120314027",
-    "rank": 17,
-    "name": "Samsung Washing Mach",
-    "creator": "skyh3ros",
-    "verifier": "ModeraGD",
-    "diff": "Insane Challenge",
-    "face": "https://gdladder.com/images/demon_logos/insane_128.webp",
-    "img": "https://img.youtube.com/vi/HoQLo4fHr9Q/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/HoQLo4fHr9Q",
-    "listType": "challenge",
-    "rawTier": 17.8,
-    "aredlPlacement": null,
-    "aredlRank": null,
-    "platPosition": null,
-    "date": "2026-11-12T12:47:18.517Z",
-    "campus": "Ilocos Region Campus",
-    "victorList": [
-      {
-        "name": "ModeraGD",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/HoQLo4fHr9Q",
-        "campus": "Ilocos Region Campus",
-        "date": "2026-11-12T12:47:18.517Z"
-      },
-      {
-        "name": "Lobster999",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/6WYyLBthNj4",
-        "campus": "Central Visayas Campus",
-        "date": "2026-12-11T11:53:33.724Z"
-      }
-    ]
-  },
-  {
     "id": "150019807",
-    "rank": 18,
+    "rank": 17,
     "name": "Potato cooker",
     "creator": "MagnusHMgd",
     "verifier": "LightBlu",
@@ -7279,7 +7245,7 @@
   },
   {
     "id": "151860493",
-    "rank": 19,
+    "rank": 18,
     "name": "Hard Challenge",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -7320,7 +7286,7 @@
   },
   {
     "id": "91194999",
-    "rank": 20,
+    "rank": 19,
     "name": "LGBT",
     "creator": "lexycat",
     "verifier": "sskazeye",
@@ -7362,7 +7328,7 @@
   },
   {
     "id": "62366541",
-    "rank": 21,
+    "rank": 20,
     "name": "diamond blade end",
     "creator": "Bubbafish1",
     "verifier": "LightBlu",
@@ -7417,7 +7383,7 @@
   },
   {
     "id": "151707218",
-    "rank": 22,
+    "rank": 21,
     "name": "LEADS DESTINATION",
     "creator": "KowaretaGablor",
     "verifier": "LeadEightyTwo",
@@ -7460,6 +7426,40 @@
         "video": "https://www.youtube.com/embed/b2w4YsBS-bs",
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-11-09T06:21:05.269Z"
+      }
+    ]
+  },
+  {
+    "id": "120314027",
+    "rank": 22,
+    "name": "Samsung Washing Mach",
+    "creator": "skyh3ros",
+    "verifier": "ModeraGD",
+    "diff": "Hard Challenge",
+    "face": "https://gdladder.com/images/demon_logos/hard_128.webp",
+    "img": "https://img.youtube.com/vi/HoQLo4fHr9Q/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/HoQLo4fHr9Q",
+    "listType": "challenge",
+    "rawTier": 13.75,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-11-12T12:47:18.517Z",
+    "campus": "Ilocos Region Campus",
+    "victorList": [
+      {
+        "name": "ModeraGD",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/HoQLo4fHr9Q",
+        "campus": "Ilocos Region Campus",
+        "date": "2026-11-12T12:47:18.517Z"
+      },
+      {
+        "name": "Lobster999",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/6WYyLBthNj4",
+        "campus": "Central Visayas Campus",
+        "date": "2026-12-11T11:53:33.724Z"
       }
     ]
   },
