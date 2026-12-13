@@ -212,6 +212,7 @@
     "platPosition": null,
     "date": "2026-12-06T07:16:32.725Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "62",
     "victorList": [
       {
         "name": "kurtidk",
@@ -220,8 +221,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-12-06T07:16:32.725Z"
       }
-    ],
-    "listpercent": "62"
+    ]
   },
   {
     "id": "46763581",
@@ -1471,6 +1471,7 @@
     "platPosition": null,
     "date": "2026-12-06T12:35:19.834Z",
     "campus": "Ilocos Region Campus",
+    "listpercent": "79",
     "victorList": [
       {
         "name": "ModeraGD",
@@ -1479,8 +1480,7 @@
         "campus": "Ilocos Region Campus",
         "date": "2026-12-06T12:35:19.834Z"
       }
-    ],
-    "listpercent": "79"
+    ]
   },
   {
     "id": "119259720",
@@ -8340,6 +8340,7 @@
     "platPosition": null,
     "date": "2026-12-07T04:41:04.229Z",
     "campus": "Main Campus",
+    "listpercent": "100",
     "victorList": [
       {
         "name": "LightBlu",
@@ -8348,8 +8349,7 @@
         "campus": "Main Campus",
         "date": "2026-12-07T04:41:04.229Z"
       }
-    ],
-    "listpercent": "100"
+    ]
   },
   {
     "id": "48382858",
