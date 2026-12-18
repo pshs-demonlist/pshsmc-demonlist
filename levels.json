@@ -6774,6 +6774,33 @@
     ]
   },
   {
+    "id": "130811305",
+    "rank": 193,
+    "name": "Griefer",
+    "creator": "VRDR",
+    "verifier": "Lobster999",
+    "diff": "Easy Demon",
+    "face": "https://gdladder.com/images/demon_logos/easy_128.webp",
+    "img": "https://img.youtube.com/vi/gwljJrtM6f8/mqdefault.jpg",
+    "video": "https://www.youtube.com/embed/gwljJrtM6f8",
+    "listType": "demon",
+    "rawTier": 0,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-12-16T13:51:10.667Z",
+    "campus": "Central Visayas Campus",
+    "victorList": [
+      {
+        "name": "Lobster999",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/gwljJrtM6f8",
+        "campus": "Central Visayas Campus",
+        "date": "2026-12-16T13:51:10.667Z"
+      }
+    ]
+  },
+  {
     "id": "149713396",
     "rank": 1,
     "name": "TriCk Extension 30",
