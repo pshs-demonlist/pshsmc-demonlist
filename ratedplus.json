@@ -814,8 +814,8 @@
         "date": "2026-10-03T22:50:54.853Z"
       }
     ],
-    "ratedPlusTier": 23.19,
-    "ratedPlusSourceTier": 23.19,
+    "ratedPlusTier": 23.21,
+    "ratedPlusSourceTier": 23.21,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -846,8 +846,8 @@
         "date": "2026-11-06T14:40:20.088Z"
       }
     ],
-    "ratedPlusTier": 23.06,
-    "ratedPlusSourceTier": 23.06,
+    "ratedPlusTier": 23.05,
+    "ratedPlusSourceTier": 23.05,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -878,7 +878,7 @@
         "date": "2026-07-06T21:03:34.840Z"
       }
     ],
-    "ratedPlusTier": 23.06,
+    "ratedPlusTier": 23.05,
     "ratedPlusSourceTier": 23.63,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
@@ -1896,7 +1896,7 @@
       }
     ],
     "ratedPlusTier": 20.16,
-    "ratedPlusSourceTier": 20.4,
+    "ratedPlusSourceTier": 20.41,
     "ratedPlusTierSource": "GDDL Precise Tier + AREDL-first Demon order clamp",
     "ratedPlusLength": null
   },
@@ -2373,8 +2373,8 @@
         "date": "2026-12-11T11:00:14.491Z"
       }
     ],
-    "ratedPlusTier": 17.96,
-    "ratedPlusSourceTier": 17.96,
+    "ratedPlusTier": 17.97,
+    "ratedPlusSourceTier": 17.97,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -2683,8 +2683,8 @@
         "date": "2026-07-06T19:47:54.372Z"
       }
     ],
-    "ratedPlusTier": 16.71,
-    "ratedPlusSourceTier": 16.71,
+    "ratedPlusTier": 16.72,
+    "ratedPlusSourceTier": 16.72,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -5088,8 +5088,8 @@
         "date": "2026-10-29T22:35:18.483Z"
       }
     ],
-    "ratedPlusTier": 6.28,
-    "ratedPlusSourceTier": 6.28,
+    "ratedPlusTier": 6.29,
+    "ratedPlusSourceTier": 6.29,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -5125,8 +5125,8 @@
         "date": "2026-11-07T13:04:58.739Z"
       }
     ],
-    "ratedPlusTier": 6.11,
-    "ratedPlusSourceTier": 6.11,
+    "ratedPlusTier": 6.12,
+    "ratedPlusSourceTier": 6.12,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
@@ -5544,8 +5544,8 @@
         "date": "2026-07-06T20:56:46.525Z"
       }
     ],
-    "ratedPlusTier": 4.52,
-    "ratedPlusSourceTier": 4.52,
+    "ratedPlusTier": 4.53,
+    "ratedPlusSourceTier": 4.53,
     "ratedPlusTierSource": "GDDL Precise Tier",
     "ratedPlusLength": null
   },
