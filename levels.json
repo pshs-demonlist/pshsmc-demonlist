@@ -9270,5 +9270,32 @@
         "date": "2026-11-17T13:04:10.376Z"
       }
     ]
+  },
+  {
+    "id": "154145928",
+    "rank": 65,
+    "name": "sakupen something",
+    "creator": "someerando",
+    "verifier": "someerando",
+    "diff": "",
+    "face": "",
+    "img": "https://img.youtube.com/vi/JE__hPzvm-c/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/JE__hPzvm-c",
+    "listType": "challenge",
+    "rawTier": 0,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-12-18T08:56:02.059Z",
+    "campus": "Main Campus",
+    "victorList": [
+      {
+        "name": "someerando",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/JE__hPzvm-c",
+        "campus": "Main Campus",
+        "date": "2026-12-18T08:56:02.059Z"
+      }
+    ]
   }
 ]
