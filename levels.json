@@ -9304,5 +9304,32 @@
         "date": "2026-11-17T13:04:10.376Z"
       }
     ]
+  },
+  {
+    "id": "153182742",
+    "rank": 66,
+    "name": "j u n i r y",
+    "creator": "arikku",
+    "verifier": "LightBlu",
+    "diff": "",
+    "face": "",
+    "img": "https://img.youtube.com/vi/2Ph9Wn6mKsk/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/2Ph9Wn6mKsk",
+    "listType": "challenge",
+    "rawTier": 0,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-12-20T14:52:59.236Z",
+    "campus": "Main Campus",
+    "victorList": [
+      {
+        "name": "LightBlu",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/2Ph9Wn6mKsk",
+        "campus": "Main Campus",
+        "date": "2026-12-20T14:52:59.236Z"
+      }
+    ]
   }
 ]
