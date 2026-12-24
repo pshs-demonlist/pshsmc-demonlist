@@ -7407,42 +7407,8 @@
     ]
   },
   {
-    "id": "150379952",
-    "rank": 14,
-    "name": "taco bell",
-    "creator": "sSeanyboii",
-    "verifier": "sSeanyboii",
-    "diff": "Insane Challenge",
-    "face": "https://gdladder.com/images/demon_logos/insane_128.webp",
-    "img": "https://img.youtube.com/vi/69TfSWQ6pIM/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/69TfSWQ6pIM",
-    "listType": "challenge",
-    "rawTier": 19,
-    "aredlPlacement": null,
-    "aredlRank": null,
-    "platPosition": null,
-    "date": "2026-10-11T23:49:24.313Z",
-    "campus": "Main Campus",
-    "victorList": [
-      {
-        "name": "sSeanyboii",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/69TfSWQ6pIM",
-        "campus": "Main Campus",
-        "date": "2026-10-11T23:49:24.313Z"
-      },
-      {
-        "name": "Fortnitekid420",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/8lGXPNwQvC0",
-        "campus": "Zamboanga Peninsula Region Campus",
-        "date": "2026-11-09T06:23:53.145Z"
-      }
-    ]
-  },
-  {
     "id": "86935458",
-    "rank": 15,
+    "rank": 14,
     "name": "A Final Memorial (coin route)",
     "creator": "ItzKiba",
     "verifier": "AliceMargatr0id",
@@ -7470,7 +7436,7 @@
   },
   {
     "id": "143603952",
-    "rank": 16,
+    "rank": 15,
     "name": "mmmmw",
     "creator": "wkwo1",
     "verifier": "wkwo1",
@@ -7504,7 +7470,7 @@
   },
   {
     "id": "150019807",
-    "rank": 17,
+    "rank": 16,
     "name": "Potato cooker",
     "creator": "MagnusHMgd",
     "verifier": "LightBlu",
@@ -7532,7 +7498,7 @@
   },
   {
     "id": "151860493",
-    "rank": 18,
+    "rank": 17,
     "name": "Hard Challenge",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -7568,6 +7534,40 @@
         "video": "https://drive.google.com/drive/folders/1L-NUc2pNAyPL-yTQoOEWlTGOfPYtu_yR?usp=sharing",
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-11-09T06:31:46.705Z"
+      }
+    ]
+  },
+  {
+    "id": "150379952",
+    "rank": 18,
+    "name": "taco bell",
+    "creator": "sSeanyboii",
+    "verifier": "sSeanyboii",
+    "diff": "Hard Challenge",
+    "face": "https://gdladder.com/images/demon_logos/hard_128.webp",
+    "img": "https://img.youtube.com/vi/69TfSWQ6pIM/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/69TfSWQ6pIM",
+    "listType": "challenge",
+    "rawTier": 14.4,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-10-11T23:49:24.313Z",
+    "campus": "Main Campus",
+    "victorList": [
+      {
+        "name": "sSeanyboii",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/69TfSWQ6pIM",
+        "campus": "Main Campus",
+        "date": "2026-10-11T23:49:24.313Z"
+      },
+      {
+        "name": "Fortnitekid420",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/8lGXPNwQvC0",
+        "campus": "Zamboanga Peninsula Region Campus",
+        "date": "2026-11-09T06:23:53.145Z"
       }
     ]
   },
