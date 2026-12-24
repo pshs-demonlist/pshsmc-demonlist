@@ -7407,42 +7407,8 @@
     ]
   },
   {
-    "id": "153182742",
-    "rank": 14,
-    "name": "j u n i r y",
-    "creator": "arikku",
-    "verifier": "LightBlu",
-    "diff": "Insane Challenge",
-    "face": "https://gdladder.com/images/demon_logos/insane_128.webp",
-    "img": "https://img.youtube.com/vi/2Ph9Wn6mKsk/maxresdefault.jpg",
-    "video": "https://www.youtube.com/embed/2Ph9Wn6mKsk",
-    "listType": "challenge",
-    "rawTier": 19.2,
-    "aredlPlacement": null,
-    "aredlRank": null,
-    "platPosition": null,
-    "date": "2026-12-20T14:52:59.236Z",
-    "campus": "Main Campus",
-    "victorList": [
-      {
-        "name": "LightBlu",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/2Ph9Wn6mKsk",
-        "campus": "Main Campus",
-        "date": "2026-12-20T14:52:59.236Z"
-      },
-      {
-        "name": "sSeanyboii",
-        "percent": 100,
-        "video": "https://www.youtube.com/embed/VSsRKEnHJLU",
-        "campus": "Main Campus",
-        "date": "2026-12-22T05:02:47.932Z"
-      }
-    ]
-  },
-  {
     "id": "150379952",
-    "rank": 15,
+    "rank": 14,
     "name": "taco bell",
     "creator": "sSeanyboii",
     "verifier": "sSeanyboii",
@@ -7476,7 +7442,7 @@
   },
   {
     "id": "86935458",
-    "rank": 16,
+    "rank": 15,
     "name": "A Final Memorial (coin route)",
     "creator": "ItzKiba",
     "verifier": "AliceMargatr0id",
@@ -7504,7 +7470,7 @@
   },
   {
     "id": "143603952",
-    "rank": 17,
+    "rank": 16,
     "name": "mmmmw",
     "creator": "wkwo1",
     "verifier": "wkwo1",
@@ -7538,7 +7504,7 @@
   },
   {
     "id": "150019807",
-    "rank": 18,
+    "rank": 17,
     "name": "Potato cooker",
     "creator": "MagnusHMgd",
     "verifier": "LightBlu",
@@ -7566,7 +7532,7 @@
   },
   {
     "id": "151860493",
-    "rank": 19,
+    "rank": 18,
     "name": "Hard Challenge",
     "creator": "LightBlu",
     "verifier": "LightBlu",
@@ -7607,7 +7573,7 @@
   },
   {
     "id": "91194999",
-    "rank": 20,
+    "rank": 19,
     "name": "LGBT",
     "creator": "lexycat",
     "verifier": "sskazeye",
@@ -7649,7 +7615,7 @@
   },
   {
     "id": "62366541",
-    "rank": 21,
+    "rank": 20,
     "name": "diamond blade end",
     "creator": "Bubbafish1",
     "verifier": "LightBlu",
@@ -7704,7 +7670,7 @@
   },
   {
     "id": "151707218",
-    "rank": 22,
+    "rank": 21,
     "name": "LEADS DESTINATION",
     "creator": "KowaretaGablor",
     "verifier": "LeadEightyTwo",
@@ -7752,7 +7718,7 @@
   },
   {
     "id": "120314027",
-    "rank": 23,
+    "rank": 22,
     "name": "Samsung Washing Mach",
     "creator": "skyh3ros",
     "verifier": "ModeraGD",
@@ -7786,7 +7752,7 @@
   },
   {
     "id": "63400900",
-    "rank": 24,
+    "rank": 23,
     "name": "Heartbeat mini wave",
     "creator": "hiyouhavepolio",
     "verifier": "LightBlu",
@@ -7813,7 +7779,7 @@
   },
   {
     "id": "143391818",
-    "rank": 25,
+    "rank": 24,
     "name": "3x 360fps FP",
     "creator": "Lightblu",
     "verifier": "Lobster999",
@@ -7847,7 +7813,7 @@
   },
   {
     "id": "69462216",
-    "rank": 26,
+    "rank": 25,
     "name": "Necromantic Forest",
     "creator": "NineDice",
     "verifier": "ModeraGD",
@@ -7876,6 +7842,40 @@
         "video": "https://www.youtube.com/embed/xM2Zxoe198Y",
         "campus": "Zamboanga Peninsula Region Campus",
         "date": "2026-11-14T05:25:28.325Z"
+      }
+    ]
+  },
+  {
+    "id": "153182742",
+    "rank": 26,
+    "name": "j u n i r y",
+    "creator": "arikku",
+    "verifier": "LightBlu",
+    "diff": "Hard Challenge",
+    "face": "https://gdladder.com/images/demon_logos/hard_128.webp",
+    "img": "https://img.youtube.com/vi/2Ph9Wn6mKsk/maxresdefault.jpg",
+    "video": "https://www.youtube.com/embed/2Ph9Wn6mKsk",
+    "listType": "challenge",
+    "rawTier": 13.5,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-12-20T14:52:59.236Z",
+    "campus": "Main Campus",
+    "victorList": [
+      {
+        "name": "LightBlu",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/2Ph9Wn6mKsk",
+        "campus": "Main Campus",
+        "date": "2026-12-20T14:52:59.236Z"
+      },
+      {
+        "name": "sSeanyboii",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/VSsRKEnHJLU",
+        "campus": "Main Campus",
+        "date": "2026-12-22T05:02:47.932Z"
       }
     ]
   },
