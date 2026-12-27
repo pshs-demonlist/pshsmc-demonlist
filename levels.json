@@ -9488,5 +9488,32 @@
         "date": "2026-11-17T13:04:10.376Z"
       }
     ]
+  },
+  {
+    "id": "123444525",
+    "rank": 67,
+    "name": "All End",
+    "creator": "CcognitionGD",
+    "verifier": "AliceMargatr0id",
+    "diff": "",
+    "face": "",
+    "img": "https://img.youtube.com/vi/L8XVvIs3UM4/mqdefault.jpg",
+    "video": "https://www.youtube.com/embed/L8XVvIs3UM4",
+    "listType": "challenge",
+    "rawTier": 0,
+    "aredlPlacement": null,
+    "aredlRank": null,
+    "platPosition": null,
+    "date": "2026-12-22T04:01:47.008Z",
+    "campus": "Davao Region Campus",
+    "victorList": [
+      {
+        "name": "AliceMargatr0id",
+        "percent": 100,
+        "video": "https://www.youtube.com/embed/L8XVvIs3UM4",
+        "campus": "Davao Region Campus",
+        "date": "2026-12-22T04:01:47.008Z"
+      }
+    ]
   }
 ]
