@@ -3060,6 +3060,7 @@
         "date": "2026-12-16T13:51:10.667Z"
       }
     ],
+    "listpercent": "75",
     "ratedPlusTier": 16.31,
     "ratedPlusSourceTier": 16.31,
     "ratedPlusTierSource": "GDDL Precise Tier",
@@ -3789,6 +3790,7 @@
         "date": "2026-12-24T03:14:21.764Z"
       }
     ],
+    "listpercent": "49",
     "ratedPlusTier": 13.5,
     "ratedPlusSourceTier": 13.5,
     "ratedPlusTierSource": "manually maintained Challenge rawTier",
