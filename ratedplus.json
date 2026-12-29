@@ -3051,6 +3051,7 @@
     "platPosition": null,
     "date": "2026-12-16T13:51:10.667Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "75",
     "victorList": [
       {
         "name": "Lobster999",
@@ -3060,7 +3061,6 @@
         "date": "2026-12-16T13:51:10.667Z"
       }
     ],
-    "listpercent": "75",
     "ratedPlusTier": 16.31,
     "ratedPlusSourceTier": 16.31,
     "ratedPlusTierSource": "GDDL Precise Tier",
@@ -3767,6 +3767,7 @@
     "platPosition": null,
     "date": "2026-12-20T14:52:59.236Z",
     "campus": "Main Campus",
+    "listpercent": "49",
     "victorList": [
       {
         "name": "LightBlu",
@@ -3790,7 +3791,6 @@
         "date": "2026-12-24T03:14:21.764Z"
       }
     ],
-    "listpercent": "49",
     "ratedPlusTier": 13.5,
     "ratedPlusSourceTier": 13.5,
     "ratedPlusTierSource": "manually maintained Challenge rawTier",
