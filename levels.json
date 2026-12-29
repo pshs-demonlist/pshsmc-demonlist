@@ -2591,6 +2591,7 @@
     "platPosition": null,
     "date": "2026-12-16T13:51:10.667Z",
     "campus": "Central Visayas Campus",
+    "listpercent": "75",
     "victorList": [
       {
         "name": "Lobster999",
@@ -2599,8 +2600,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-12-16T13:51:10.667Z"
       }
-    ],
-    "listpercent": "75"
+    ]
   },
   {
     "id": "72240540",
@@ -7938,6 +7938,7 @@
     "platPosition": null,
     "date": "2026-12-20T14:52:59.236Z",
     "campus": "Main Campus",
+    "listpercent": "49",
     "victorList": [
       {
         "name": "LightBlu",
@@ -7960,8 +7961,7 @@
         "campus": "Central Visayas Campus",
         "date": "2026-12-24T03:14:21.764Z"
       }
-    ],
-    "listpercent": "49"
+    ]
   },
   {
     "id": "150351147",
